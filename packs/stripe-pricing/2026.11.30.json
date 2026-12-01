@@ -1,0 +1,22 @@
+{
+  "description": "Stripe pricing page",
+  "docpull_version": "6.11.0",
+  "expected": {
+    "stripe-com-pricing": {
+      "https://stripe.com/pricing": "2cdad28902f0b87302b9d47dc9032eb264794f68cde578e2b146ef71c9a62aa6"
+    }
+  },
+  "name": "stripe-pricing",
+  "schema_version": 1,
+  "sources": [
+    {
+      "discovered_urls": [
+        "https://stripe.com/pricing"
+      ],
+      "name": "stripe-com-pricing",
+      "type": "auto",
+      "url": "https://stripe.com/pricing"
+    }
+  ],
+  "version": "2026.11.30"
+}

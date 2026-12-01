@@ -1,0 +1,10 @@
+# Recipes map page URLs to sha256 content hashes; gitleaks reads those 64-hex
+# digests as generic secrets. Allow a finding only when the matched text is a
+# quoted 64-hex digest; every other rule and match still applies.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "sha256 content hashes in pack recipes"
+regexTarget = "match"
+regexes = ['''":\s*"[0-9a-f]{64}"$''']

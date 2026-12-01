@@ -1,0 +1,22 @@
+{
+  "description": "AWS Service Terms",
+  "docpull_version": "6.11.0",
+  "expected": {
+    "aws-amazon-com-service-terms": {
+      "https://aws.amazon.com/service-terms/": "78c5d1f9848704de34c5b8bc98ca5b70d5576aee92e65dd513487c6f7d9f7d7a"
+    }
+  },
+  "name": "aws-service-terms",
+  "schema_version": 1,
+  "sources": [
+    {
+      "discovered_urls": [
+        "https://aws.amazon.com/service-terms/"
+      ],
+      "name": "aws-amazon-com-service-terms",
+      "type": "auto",
+      "url": "https://aws.amazon.com/service-terms/"
+    }
+  ],
+  "version": "2026.11.30"
+}
