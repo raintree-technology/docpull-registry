@@ -2,12 +2,17 @@
   "packs": {
     "anthropic": {
       "description": "Claude API and Claude Code documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 280,
           "path": "packs/anthropic/2026.11.30.json",
           "sha256": "45e7303fe54c168cf24c6296dc74ef50df352d5c5f9480a822fa22b94b0ffa5f"
+        },
+        "2026.12.2": {
+          "pages": 280,
+          "path": "packs/anthropic/2026.12.2.json",
+          "sha256": "1b95b15f3b740365b52056b0b442453c922a20c29380746ba9258830456ef3be"
         }
       }
     },
@@ -35,23 +40,33 @@
     },
     "bun": {
       "description": "Bun runtime documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 271,
           "path": "packs/bun/2026.11.30.json",
           "sha256": "90c6783ec534283afb7af5d59a1a9eece45e9366505dfecf6e7d53d3a3bcb28c"
+        },
+        "2026.12.2": {
+          "pages": 271,
+          "path": "packs/bun/2026.12.2.json",
+          "sha256": "abb2290781458808e01f36e446af28325ffc118c91ed846df0800e452bbc5820"
         }
       }
     },
     "cloudflare-workers": {
       "description": "Cloudflare Workers documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 298,
           "path": "packs/cloudflare-workers/2026.11.30.json",
           "sha256": "0b8c2650531cea13df407137b591e468ddb46b0f32ed1f290627f79330c04ab2"
+        },
+        "2026.12.2": {
+          "pages": 298,
+          "path": "packs/cloudflare-workers/2026.12.2.json",
+          "sha256": "ba9e56bc3d1732b71419c9a19890768dff816d2e1b8b3ff72afd29c62cf58b8e"
         }
       }
     },
@@ -68,122 +83,177 @@
     },
     "docker": {
       "description": "Docker documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 299,
           "path": "packs/docker/2026.11.30.json",
           "sha256": "de2d7b7207407eb46351972722117c1881e1f3031b49f6507a0bc0da21957007"
+        },
+        "2026.12.2": {
+          "pages": 299,
+          "path": "packs/docker/2026.12.2.json",
+          "sha256": "9c419f914405a89a1725908ba937627c797bbd91394addbbd8c46c6fca41e0c3"
         }
       }
     },
     "fastapi": {
       "description": "FastAPI documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 154,
           "path": "packs/fastapi/2026.11.30.json",
           "sha256": "2a88132987dcf23e872e34b921c97821d7f377539ba9b45fb437e86d471423d1"
+        },
+        "2026.12.2": {
+          "pages": 154,
+          "path": "packs/fastapi/2026.12.2.json",
+          "sha256": "57cf6223acc7e924de360f407c6e27050040d72edd69e22369baea95827c5bb3"
         }
       }
     },
     "github-actions": {
       "description": "GitHub Actions documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 289,
           "path": "packs/github-actions/2026.11.30.json",
           "sha256": "de067b2548d7b11db2eef608b7559ed07bbeaf89fa362ebc549911a26833b34e"
+        },
+        "2026.12.2": {
+          "pages": 289,
+          "path": "packs/github-actions/2026.12.2.json",
+          "sha256": "13cb88af0ebc63cd7ef0a2301ddb42d85e043f88a19b73408db85a053e0ec438"
         }
       }
     },
     "github-changelog": {
       "description": "GitHub product changelog, latest entries",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 47,
           "path": "packs/github-changelog/2026.11.30.json",
           "sha256": "7b712a792a3e6c9e8fa511c8facf3788953fcfd34c089c3b7bacd36b7df31c2b"
+        },
+        "2026.12.2": {
+          "pages": 44,
+          "path": "packs/github-changelog/2026.12.2.json",
+          "sha256": "106716b6f4339e8d29f5cc23f91b7ec26dd21e164ca987e0cd879d1aeeb85d86"
         }
       }
     },
     "kubernetes": {
       "description": "Kubernetes concepts, tasks, and reference",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 299,
           "path": "packs/kubernetes/2026.11.30.json",
           "sha256": "d0b659491c489ef7cc3ecfc7774483af0b2d92e2c2de00e4b33611fec4526692"
+        },
+        "2026.12.2": {
+          "pages": 299,
+          "path": "packs/kubernetes/2026.12.2.json",
+          "sha256": "6d021d75598f701d8aefe360baebc6375fb19cb525f33bf8db13d902f3b3753c"
         }
       }
     },
     "mcp": {
       "description": "Model Context Protocol specification and docs",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 215,
           "path": "packs/mcp/2026.11.30.json",
           "sha256": "20c349ec86ae7693ace422df7385eded5f3a6a8d6e411d3cf4ae965b3f3fb1b1"
+        },
+        "2026.12.2": {
+          "pages": 215,
+          "path": "packs/mcp/2026.12.2.json",
+          "sha256": "ee6c34409ada27db12f5284ed4cfee69e33574c178b5166c5f04da43e42c1f52"
         }
       }
     },
     "nextjs": {
       "description": "Next.js framework documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 296,
           "path": "packs/nextjs/2026.11.30.json",
           "sha256": "b440f170bafa42b321cbf78feeb23913c6b1be85d81ec86c73cc5e2fb029be66"
+        },
+        "2026.12.2": {
+          "pages": 295,
+          "path": "packs/nextjs/2026.12.2.json",
+          "sha256": "d6e7349934b13dcc66f89c620bbe250b9adad804a679b6e0c97e89935c767ea4"
         }
       }
     },
     "openai": {
       "description": "OpenAI API guides and reference",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 295,
           "path": "packs/openai/2026.11.30.json",
           "sha256": "c665b17be1f301c901a8127af0a90c1646dedfb87a6f7719fb7cf4f827628e72"
+        },
+        "2026.12.2": {
+          "pages": 295,
+          "path": "packs/openai/2026.12.2.json",
+          "sha256": "8396c24445a592e42d3ca356e00b572896fe67075c3ded5e8447d54f6bce80c0"
         }
       }
     },
     "postgres": {
       "description": "Current PostgreSQL documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 296,
           "path": "packs/postgres/2026.11.30.json",
           "sha256": "d816a0f931148cb6023dfdf7a7995a3e5c2881371ebf08098ad480b8ec859f52"
+        },
+        "2026.12.2": {
+          "pages": 296,
+          "path": "packs/postgres/2026.12.2.json",
+          "sha256": "b5ec33c9fb690af478b9c6dd590c27e227e4ef8c7ff8f5d8d048f6228b62ca73"
         }
       }
     },
     "python": {
       "description": "Python 3 standard library and language reference",
-      "latest": "2026.11.30-2",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30-2": {
           "pages": 225,
           "path": "packs/python/2026.11.30-2.json",
           "sha256": "d56830b69b8bdf87cd2ef9d38ea5ba8b68a4ddca0cf975c7a361f9b82bdc8f4a"
+        },
+        "2026.12.2": {
+          "pages": 6,
+          "path": "packs/python/2026.12.2.json",
+          "sha256": "e31e8c0f8f254bf09354adeb955b674a1cff219118a09aada46efb1f85151f04"
         }
       }
     },
     "react": {
       "description": "Official React documentation and API reference",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 300,
           "path": "packs/react/2026.11.30.json",
           "sha256": "bf84de64195a4bb730751ebe7bf6c3b2ca1ea220bb36d67a4107b4f8c1919219"
+        },
+        "2026.12.2": {
+          "pages": 300,
+          "path": "packs/react/2026.12.2.json",
+          "sha256": "178c613bd052604947af01092650704554b15f062c2cc4f23459402926473724"
         }
       }
     },
@@ -200,12 +270,17 @@
     },
     "stripe": {
       "description": "Stripe payments, billing, API, and SDK documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 296,
           "path": "packs/stripe/2026.11.30.json",
           "sha256": "eea83b4a66480eedb18f6f0003886025949b210142d1e341b9715e795ee1def4"
+        },
+        "2026.12.2": {
+          "pages": 296,
+          "path": "packs/stripe/2026.12.2.json",
+          "sha256": "87ffad7b1551005e5d506b5059bc61fac234ad8d7df009b4c83ce7edd0bbab56"
         }
       }
     },
@@ -222,45 +297,65 @@
     },
     "supabase": {
       "description": "Supabase documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 290,
           "path": "packs/supabase/2026.11.30.json",
           "sha256": "3e1f74d5c30926e3015eebff18465e2c2eee0d7f32796d81cf721700e16e5067"
+        },
+        "2026.12.2": {
+          "pages": 290,
+          "path": "packs/supabase/2026.12.2.json",
+          "sha256": "cef859003cecccdd0c2e16d70d3da1aa7c15113f9d9561ae77891d3243c286bd"
         }
       }
     },
     "tailwindcss": {
       "description": "Tailwind CSS documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 297,
           "path": "packs/tailwindcss/2026.11.30.json",
           "sha256": "dc5f9e33a275e3c20a5983bf0f5deccb2716bad71d11bee2f39a6a264990ea73"
+        },
+        "2026.12.2": {
+          "pages": 297,
+          "path": "packs/tailwindcss/2026.12.2.json",
+          "sha256": "88fd1abaa507da746313307b3ede197f5c48bc247f65437274a6de89334b33d9"
         }
       }
     },
     "terraform": {
       "description": "Terraform language and CLI documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 298,
           "path": "packs/terraform/2026.11.30.json",
           "sha256": "c7430bb853e89c543ebec0167d3855b95458615c44c998eb08a1ab897bc1c012"
+        },
+        "2026.12.2": {
+          "pages": 298,
+          "path": "packs/terraform/2026.12.2.json",
+          "sha256": "a465e9f6f1eb0934ca2b8b38668f3850adae2874ad867c42fa34599c2988455d"
         }
       }
     },
     "vercel": {
       "description": "Vercel platform documentation",
-      "latest": "2026.11.30",
+      "latest": "2026.12.2",
       "versions": {
         "2026.11.30": {
           "pages": 285,
           "path": "packs/vercel/2026.11.30.json",
           "sha256": "f255a3c885d54adab77faa8df227abb6c3e83a93fc57ea60eb4a4dc24a28b8a3"
+        },
+        "2026.12.2": {
+          "pages": 285,
+          "path": "packs/vercel/2026.12.2.json",
+          "sha256": "d3755f8fd7d09f1e41af075532e44de7d8b198181c16edf06cffe14c57fd36db"
         }
       }
     },

@@ -1,0 +1,33 @@
+{
+  "description": "Python 3 standard library and language reference",
+  "docpull_version": "6.11.0",
+  "expected": {
+    "docs-python-org-3": {
+      "https://docs.python.org/3.11/": "de6a47694af26c5bbda470691f2e98e6820c58fc4ed44fafe33b584c21ddf375",
+      "https://docs.python.org/3.12/": "b448a916c9b09f2f65816e43fe40eace27eeb3b99e6883e776a0260881698818",
+      "https://docs.python.org/3.13/": "58a73ff146ce175836ebda8be6db207a1b9eb216c790c3da9bc70cba3a244127",
+      "https://docs.python.org/3.14/": "d72650fc4183c902ba666cde4ef7b914ee35ebd4e602499989ee66c00889ef57",
+      "https://docs.python.org/3.15/": "a0ba4f406ca7f7c033b19387061b73e165bfc0c8c303e516877869279c3eb47f",
+      "https://docs.python.org/3.16/": "2a169689aff6c6234ef2893668aefd42cb559e245489dd20a792ecabfa996aad"
+    }
+  },
+  "name": "python",
+  "schema_version": 1,
+  "sources": [
+    {
+      "discovered_urls": [
+        "https://docs.python.org/3.11/",
+        "https://docs.python.org/3.12/",
+        "https://docs.python.org/3.13/",
+        "https://docs.python.org/3.14/",
+        "https://docs.python.org/3.15/",
+        "https://docs.python.org/3.16/",
+        "https://docs.python.org/3/"
+      ],
+      "name": "docs-python-org-3",
+      "type": "auto",
+      "url": "https://docs.python.org/3/"
+    }
+  ],
+  "version": "2026.12.2"
+}
