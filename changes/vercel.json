@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 131,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [
+          "https://vercel.com/academy/svelte-on-vercel/streaming-chat"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/careers/technical-business-development-representative-6236991004",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/docs/ai-gateway/authentication-and-byok",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions/structured-outputs",
+          "https://vercel.com/docs/functions",
+          "https://vercel.com/docs/rest-api/sdk/marketplace/update-resource-secrets",
+          "https://vercel.com/kb",
+          "https://vercel.com/kb/ai",
+          "https://vercel.com/kb/ai-sdk",
+          "https://vercel.com/kb/cdn",
+          "https://vercel.com/kb/chat-sdk",
+          "https://vercel.com/kb/enterprise",
+          "https://vercel.com/kb/guide/background-workers-on-vercel",
+          "https://vercel.com/kb/guide/eve-vs-ai-sdk-agents-vs-workflowagent",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/kb/guide/migrate-cloudflare-workflows-to-vercel-workflows",
+          "https://vercel.com/kb/guide/vercel-daemons-eve-agents",
+          "https://vercel.com/kb/guide/vercel-sandbox-vs-e2b",
+          "https://vercel.com/kb/tanstack",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 26,
+          "removed": 1,
+          "total": 285
+        },
+        "removed": [
+          "https://vercel.com/docs/ai-gateway/getting-started/migrate-to-ai-gateway"
+        ]
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "vercel"
+}

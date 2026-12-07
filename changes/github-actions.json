@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 36,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+          "https://docs.github.com/en/copilot",
+          "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site",
+          "https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "github-actions"
+}

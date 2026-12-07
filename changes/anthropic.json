@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 85,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart",
+          "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/overview",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/java",
+          "https://platform.claude.com/docs/en/get-started",
+          "https://platform.claude.com/docs/en/manage-claude/access-transparency",
+          "https://platform.claude.com/docs/en/manage-claude/admin-api-keys",
+          "https://platform.claude.com/docs/en/manage-claude/authentication",
+          "https://platform.claude.com/docs/en/managed-agents/quickstart",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 13,
+          "removed": 0,
+          "total": 280
+        },
+        "removed": []
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "anthropic"
+}

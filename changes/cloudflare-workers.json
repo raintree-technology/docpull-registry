@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 30,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [
+          "https://developers.cloudflare.com/agent-setup/antigravity-cli/"
+        ],
+        "changed": [
+          "https://developers.cloudflare.com/agent-memory/get-started/",
+          "https://developers.cloudflare.com/agent-setup/",
+          "https://developers.cloudflare.com/agent-setup/bionic/",
+          "https://developers.cloudflare.com/agent-setup/claude-code/",
+          "https://developers.cloudflare.com/agent-setup/codex/",
+          "https://developers.cloudflare.com/agent-setup/command-code/",
+          "https://developers.cloudflare.com/agent-setup/cursor/",
+          "https://developers.cloudflare.com/agent-setup/devin/",
+          "https://developers.cloudflare.com/agent-setup/droid/",
+          "https://developers.cloudflare.com/agent-setup/github-copilot/",
+          "https://developers.cloudflare.com/agent-setup/opencode/",
+          "https://developers.cloudflare.com/agent-setup/pi/",
+          "https://developers.cloudflare.com/agent-setup/vibe/",
+          "https://developers.cloudflare.com/agent-setup/visual-studio-code/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk/",
+          "https://developers.cloudflare.com/agents/agent-class/run-workflows/",
+          "https://developers.cloudflare.com/agents/agent-class/sub-agents/",
+          "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop/",
+          "https://developers.cloudflare.com/agents/examples/chat-agent/",
+          "https://developers.cloudflare.com/agents/examples/chatgpt-app/",
+          "https://developers.cloudflare.com/agents/examples/slack-agent/",
+          "https://developers.cloudflare.com/agents/examples/voice-agent/",
+          "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime/",
+          "https://developers.cloudflare.com/agents/getting-started/quick-start/",
+          "https://developers.cloudflare.com/agents/harnesses/opencode/",
+          "https://developers.cloudflare.com/agents/harnesses/pi/",
+          "https://developers.cloudflare.com/agents/harnesses/think/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/",
+          "https://developers.cloudflare.com/agents/runtime/observability/tracing/",
+          "https://developers.cloudflare.com/agents/skills/execution/",
+          "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk/",
+          "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime/",
+          "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai/",
+          "https://developers.cloudflare.com/agents/tools/filesystem/",
+          "https://developers.cloudflare.com/agents/tools/payments/mpp/accept-payments/",
+          "https://developers.cloudflare.com/ai-gateway/features/policies/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 37,
+          "removed": 1,
+          "total": 298
+        },
+        "removed": [
+          "https://developers.cloudflare.com/ai-gateway/features/spend-limits/"
+        ]
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "cloudflare-workers"
+}

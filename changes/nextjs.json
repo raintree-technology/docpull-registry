@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 21,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [
+          "https://nextjs.org/docs/app/guides/multi-tenant"
+        ],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/docs/app/guides/mdx",
+          "https://nextjs.org/docs/messages/empty-generate-static-params",
+          "https://nextjs.org/docs/messages/google-font-display",
+          "https://nextjs.org/docs/messages/google-font-preconnect",
+          "https://nextjs.org/docs/messages/next-dynamic-modules",
+          "https://nextjs.org/docs/messages/next-script-for-ga",
+          "https://nextjs.org/docs/messages/no-async-client-component",
+          "https://nextjs.org/docs/messages/no-before-interactive-script-outside-document",
+          "https://nextjs.org/docs/messages/no-cache",
+          "https://nextjs.org/docs/messages/no-css-tags",
+          "https://nextjs.org/docs/messages/no-document-import-in-page",
+          "https://nextjs.org/docs/messages/no-duplicate-head",
+          "https://nextjs.org/docs/messages/no-head-element",
+          "https://nextjs.org/docs/messages/no-head-import-in-document",
+          "https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "https://nextjs.org/docs/messages/no-sync-scripts",
+          "https://nextjs.org/docs/messages/no-unwanted-polyfillio",
+          "https://nextjs.org/docs/messages/url-deprecated",
+          "https://nextjs.org/docs/pages/guides/mdx"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 20,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "nextjs"
+}

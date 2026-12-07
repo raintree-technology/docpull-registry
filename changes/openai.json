@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 101,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/private-safety-processing",
+          "https://developers.openai.com/api/docs/guides/tools-web-search",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/quickstart"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 6,
+          "removed": 0,
+          "total": 295
+        },
+        "removed": []
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "openai"
+}

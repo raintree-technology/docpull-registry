@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 38,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-07",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/batch-api/supported-endpoints",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/customer-management",
+          "https://docs.stripe.com/customer-management/configure-portal",
+          "https://docs.stripe.com/customer-management/portal-deep-links"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 10,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.7"
+    }
+  ],
+  "name": "stripe"
+}
