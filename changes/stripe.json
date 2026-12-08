@@ -2,6 +2,45 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/billing/subscriptions/acss-debit",
+          "https://docs.stripe.com/billing/subscriptions/billing-mode",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=elements&api-integration=checkout",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=android",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=ios",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=react-native",
+          "https://docs.stripe.com/billing/subscriptions/import-subscriptions-toolkit",
+          "https://docs.stripe.com/billing/subscriptions/quantities",
+          "https://docs.stripe.com/billing/subscriptions/trials",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital",
+          "https://docs.stripe.com/get-started/account/checklist",
+          "https://docs.stripe.com/keys/restricted-api-keys"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 17,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 38,
         "changed": 0,
         "level": "minor",

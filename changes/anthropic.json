@@ -2,6 +2,79 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "https://platform.claude.com/docs/en/api/beta/organization",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/connectors/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/plugins/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/skills/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/users/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/api_keys/list",
+          "https://platform.claude.com/docs/en/api/models/list",
+          "https://platform.claude.com/docs/en/api/user_profiles/list",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws",
+          "https://platform.claude.com/docs/en/build-with-claude/overview",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
+          "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+          "https://platform.claude.com/docs/en/manage-claude/access-transparency",
+          "https://platform.claude.com/docs/en/manage-claude/admin-api-keys",
+          "https://platform.claude.com/docs/en/manage-claude/cmek",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-api-access",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-integration-patterns",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-org-data",
+          "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/human-review-and-access-transparency",
+          "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-console",
+          "https://platform.claude.com/docs/en/manage-claude/inference-hooks",
+          "https://platform.claude.com/docs/en/manage-claude/inference-hooks-file-checks",
+          "https://platform.claude.com/docs/en/manage-claude/plugins-api",
+          "https://platform.claude.com/docs/en/manage-claude/usage-cost-api",
+          "https://platform.claude.com/docs/en/manage-claude/user-management",
+          "https://platform.claude.com/docs/en/managed-agents/environments",
+          "https://platform.claude.com/docs/en/managed-agents/secure-deployment",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/differences",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/upgrade",
+          "https://platform.claude.com/docs/en/managed-agents/vaults",
+          "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
+          "https://platform.claude.com/docs/en/release-notes/feed.xml",
+          "https://platform.claude.com/docs/en/release-notes/overview",
+          "https://platform.claude.com/login?returnTo=%2Fdocs%2Fen%2Fhome",
+          "https://platform.claude.com/settings/organization"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 47,
+          "removed": 1,
+          "total": 280
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/build-with-claude/extended-thinking"
+        ]
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 85,
         "changed": 0,
         "level": "minor",

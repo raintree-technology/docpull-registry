@@ -2,6 +2,31 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopackFileSystemCache",
+          "https://nextjs.org/docs/app/api-reference/config/next-config-js/typedRoutes"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 21,
         "changed": 0,
         "level": "minor",

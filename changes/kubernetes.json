@@ -2,6 +2,30 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://kubernetes.io/docs/concepts/security/service-accounts/",
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 100,
         "changed": 0,
         "level": "minor",

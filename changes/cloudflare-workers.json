@@ -2,6 +2,69 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.cloudflare.com/agent-memory/get-started/",
+          "https://developers.cloudflare.com/agents/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk/",
+          "https://developers.cloudflare.com/agents/agent-class/run-workflows/",
+          "https://developers.cloudflare.com/agents/agent-class/sub-agents/",
+          "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop/",
+          "https://developers.cloudflare.com/agents/examples/chat-agent/",
+          "https://developers.cloudflare.com/agents/examples/chatgpt-app/",
+          "https://developers.cloudflare.com/agents/examples/slack-agent/",
+          "https://developers.cloudflare.com/agents/examples/voice-agent/",
+          "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime/",
+          "https://developers.cloudflare.com/agents/getting-started/quick-start/",
+          "https://developers.cloudflare.com/agents/harnesses/opencode/",
+          "https://developers.cloudflare.com/agents/harnesses/pi/",
+          "https://developers.cloudflare.com/agents/harnesses/think/",
+          "https://developers.cloudflare.com/agents/harnesses/think/channels/",
+          "https://developers.cloudflare.com/agents/harnesses/think/client-tools/",
+          "https://developers.cloudflare.com/agents/harnesses/think/configuration/",
+          "https://developers.cloudflare.com/agents/harnesses/think/context/",
+          "https://developers.cloudflare.com/agents/harnesses/think/lifecycle-hooks/",
+          "https://developers.cloudflare.com/agents/harnesses/think/messengers/",
+          "https://developers.cloudflare.com/agents/harnesses/think/programmatic-submissions/",
+          "https://developers.cloudflare.com/agents/harnesses/think/recovery/",
+          "https://developers.cloudflare.com/agents/harnesses/think/scheduled-tasks/",
+          "https://developers.cloudflare.com/agents/harnesses/think/sub-agents/",
+          "https://developers.cloudflare.com/agents/harnesses/think/tools/",
+          "https://developers.cloudflare.com/agents/harnesses/think/workflows/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/",
+          "https://developers.cloudflare.com/agents/models/pi-ai/",
+          "https://developers.cloudflare.com/agents/runtime/capabilities/websockets/",
+          "https://developers.cloudflare.com/agents/runtime/routing/",
+          "https://developers.cloudflare.com/agents/runtime/routing/authentication/",
+          "https://developers.cloudflare.com/agents/runtime/routing/custom-routing/",
+          "https://developers.cloudflare.com/agents/runtime/routing/options/",
+          "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk/",
+          "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime/",
+          "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai/",
+          "https://developers.cloudflare.com/agents/tools/filesystem/",
+          "https://developers.cloudflare.com/agents/tools/payments/mpp/accept-payments/",
+          "https://developers.cloudflare.com/ai-gateway/configuration/cloudflare-access/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 41,
+          "removed": 0,
+          "total": 298
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 30,
         "changed": 0,
         "level": "minor",

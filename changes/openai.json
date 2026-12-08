@@ -2,6 +2,43 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/guides/csam-classifier",
+          "https://developers.openai.com/api/docs/guides/text",
+          "https://developers.openai.com/api/docs/guides/voice-prompting",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/libraries/openai-cli",
+          "https://developers.openai.com/api/docs/quickstart",
+          "https://developers.openai.com/cookbook",
+          "https://developers.openai.com/llms.txt",
+          "https://developers.openai.com/plugins/build/auth",
+          "https://developers.openai.com/plugins/build/plugins",
+          "https://developers.openai.com/plugins/deploy/app-review",
+          "https://developers.openai.com/plugins/deploy/submission",
+          "https://developers.openai.com/plugins/deploy/submission-errors",
+          "https://developers.openai.com/plugins/guides/submit-claude-plugin"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 15,
+          "removed": 0,
+          "total": 295
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    },
+    {
+      "claims": {
         "added": 101,
         "changed": 0,
         "level": "minor",

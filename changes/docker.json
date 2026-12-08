@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 28,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [
+          "https://docs.docker.com/offload/install/"
+        ],
+        "changed": [
+          "https://docs.docker.com/accounts/individual/create-account/",
+          "https://docs.docker.com/accounts/individual/manage-account/",
+          "https://docs.docker.com/ai/governance/local/network-rules/",
+          "https://docs.docker.com/ai/governance/reference/network-rules/",
+          "https://docs.docker.com/ai/sandboxes/security/isolation/",
+          "https://docs.docker.com/dhi/how-to/customize/",
+          "https://docs.docker.com/offload/",
+          "https://docs.docker.com/offload/quickstart/",
+          "https://docs.docker.com/reference/api/ai-governance-audit-logs/latest/",
+          "https://docs.docker.com/security/authentication/single-sign-on/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 10,
+          "removed": 1,
+          "total": 299
+        },
+        "removed": [
+          "https://docs.docker.com/compose/how-tos/startup-order/"
+        ]
+      },
+      "version": "2026.12.8"
+    }
+  ],
+  "name": "docker"
+}

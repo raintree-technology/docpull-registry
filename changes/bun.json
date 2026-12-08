@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 10,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/project/building-windows",
+          "https://bun.sh/docs/project/contributing",
+          "https://bun.sh/docs/project/license",
+          "https://bun.sh/docs/runtime/archive",
+          "https://bun.sh/docs/runtime/image",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 6,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    }
+  ],
+  "name": "bun"
+}

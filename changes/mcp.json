@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 18,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-08",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://modelcontextprotocol.io/extensions/client-matrix"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 215
+        },
+        "removed": []
+      },
+      "version": "2026.12.8"
+    }
+  ],
+  "name": "mcp"
+}
