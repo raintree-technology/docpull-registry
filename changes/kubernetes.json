@@ -7,6 +7,33 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+          "https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/",
+          "https://kubernetes.io/releases/1.35/",
+          "https://kubernetes.io/releases/1.36/",
+          "https://kubernetes.io/releases/1.37/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-08",
       "pages": {
         "added": [],

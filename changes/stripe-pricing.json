@@ -2,6 +2,29 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://stripe.com/pricing"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 1
+        },
+        "removed": []
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
         "added": 4,
         "changed": 0,
         "level": "minor",

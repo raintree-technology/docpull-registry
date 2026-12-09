@@ -2,6 +2,66 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/oauth",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/checkout",
+          "https://docs.stripe.com/apple-pay/apple-pay-recurring",
+          "https://docs.stripe.com/atlas",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=checkout&ui=embedded-page&platform=web",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=elements&api-integration=checkout",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=elements&api-integration=paymentintents",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=android",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=ios",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=react-native",
+          "https://docs.stripe.com/billing/subscriptions/paypal",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/alerts",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-in-bulk",
+          "https://docs.stripe.com/capital/api-integration",
+          "https://docs.stripe.com/capital/getting-started/enable-financial-account-payouts",
+          "https://docs.stripe.com/customer-management",
+          "https://docs.stripe.com/customer-management/portal-deep-links",
+          "https://docs.stripe.com/error-handling",
+          "https://docs.stripe.com/file-upload",
+          "https://docs.stripe.com/get-started/account/orgs/sharing/customers-payment-methods",
+          "https://docs.stripe.com/keys",
+          "https://docs.stripe.com/keys-best-practices",
+          "https://docs.stripe.com/keys/managed-api-keys",
+          "https://docs.stripe.com/keys/organization-api-keys",
+          "https://docs.stripe.com/keys/permissions-reference",
+          "https://docs.stripe.com/keys/restricted-api-keys",
+          "https://docs.stripe.com/subscriptions/pricing-models/flat-rate-pricing",
+          "https://docs.stripe.com/upgrades"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 34,
+          "removed": 1,
+          "total": 296
+        },
+        "removed": [
+          "https://docs.stripe.com/changelog/2012-09-24/discounts-no-longer-extraneous-id-field"
+        ]
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "breaking",

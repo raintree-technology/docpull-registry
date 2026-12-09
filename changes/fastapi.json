@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 354,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [
+          "https://fastapi.tiangolo.com/advanced/lifespan/",
+          "https://fastapi.tiangolo.com/advanced/testing-lifespan/"
+        ],
+        "changed": [
+          "https://fastapi.tiangolo.com/advanced/advanced-dependencies/",
+          "https://fastapi.tiangolo.com/advanced/async-tests/",
+          "https://fastapi.tiangolo.com/alternatives/",
+          "https://fastapi.tiangolo.com/deployment/docker/",
+          "https://fastapi.tiangolo.com/features/",
+          "https://fastapi.tiangolo.com/reference/apirouter/",
+          "https://fastapi.tiangolo.com/reference/dependencies/",
+          "https://fastapi.tiangolo.com/reference/fastapi/",
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/sql-databases/"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 11,
+          "removed": 2,
+          "total": 158
+        },
+        "removed": [
+          "https://fastapi.tiangolo.com/advanced/events/",
+          "https://fastapi.tiangolo.com/advanced/testing-events/"
+        ]
+      },
+      "version": "2026.12.9"
+    }
+  ],
+  "name": "fastapi"
+}

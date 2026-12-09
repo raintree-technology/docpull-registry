@@ -7,6 +7,82 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [
+          "https://vercel.com/partners/solution-partners/maker-tech"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons",
+          "https://vercel.com/blog/behind-the-scenes-of-vercels-infrastructure",
+          "https://vercel.com/blog/changelog-march-2020",
+          "https://vercel.com/blog/edge-config-ultra-low-latency-data-at-the-edge",
+          "https://vercel.com/blog/from-idea-to-100-million-views-instafest-music-festival-application",
+          "https://vercel.com/blog/gatsby-analytics",
+          "https://vercel.com/blog/how-to-build-scalable-ai-applications",
+          "https://vercel.com/blog/how-to-choose-the-best-rendering-strategy-for-your-app",
+          "https://vercel.com/blog/how-v0-authenticates-to-snowflake-without-exposing-the-users-oauth-token",
+          "https://vercel.com/blog/how-we-run-vercels-cdn-in-front-of-discourse",
+          "https://vercel.com/blog/improving-developer-workflow",
+          "https://vercel.com/blog/introducing-geist-serif",
+          "https://vercel.com/blog/introducing-react-best-practices",
+          "https://vercel.com/blog/introducing-vercel-drains",
+          "https://vercel.com/blog/model-context-protocol-mcp-explained",
+          "https://vercel.com/blog/monorepos",
+          "https://vercel.com/blog/new-website-joins-forces-with-v0",
+          "https://vercel.com/blog/next",
+          "https://vercel.com/blog/next2",
+          "https://vercel.com/blog/next3",
+          "https://vercel.com/blog/next5",
+          "https://vercel.com/blog/nextjs-conf-2022",
+          "https://vercel.com/blog/page/2",
+          "https://vercel.com/blog/page/3",
+          "https://vercel.com/blog/the-future-of-svelte-an-interview-with-rich-harris",
+          "https://vercel.com/blog/v0-app",
+          "https://vercel.com/blog/vercel-blob-now-generally-available",
+          "https://vercel.com/blog/vercel-for-enterprise",
+          "https://vercel.com/blog/your-guide-to-headless-commerce",
+          "https://vercel.com/blog/zeit-is-now-vercel",
+          "https://vercel.com/careers/technical-business-development-representative-6236991004",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/customers/managing-major-traffic-spikes-during-ticket-drops-with-vercel",
+          "https://vercel.com/docs/cli/deploying-from-cli",
+          "https://vercel.com/docs/frameworks/agents/flue",
+          "https://vercel.com/docs/git",
+          "https://vercel.com/docs/rest-api/sdk/authentication/get-auth-token-metadata",
+          "https://vercel.com/docs/rest-api/sdk/kms/create-an-issuer",
+          "https://vercel.com/docs/rest-api/sdk/kms/get-an-issuer",
+          "https://vercel.com/docs/rest-api/sdk/kms/revoke-a-signing-key",
+          "https://vercel.com/docs/rest-api/sdk/kms/update-an-issuer",
+          "https://vercel.com/docs/saml",
+          "https://vercel.com/docs/sign-in-with-vercel/troubleshooting",
+          "https://vercel.com/kb",
+          "https://vercel.com/kb/ai-sdk",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 50,
+          "removed": 1,
+          "total": 285
+        },
+        "removed": [
+          "https://vercel.com/docs/plans"
+        ]
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-08",
       "pages": {
         "added": [],

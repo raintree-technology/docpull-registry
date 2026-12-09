@@ -2,6 +2,70 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 1,
+        "level": "breaking",
+        "removed": 2
+      },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+          "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+          "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+        ],
+        "changed": [
+          "https://blog.github.com/",
+          "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+          "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+          "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+          "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+          "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+          "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+          "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+          "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+          "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+          "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+          "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=actions",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=ecosystem-and-accessibility",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=platform-governance",
+          "https://blog.github.com/changelog/?label=projects-and-issues",
+          "https://blog.github.com/changelog/?label=supply-chain-security",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 6,
+          "changed": 28,
+          "removed": 6,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/",
+          "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
+          "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
+          "https://blog.github.com/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1/",
+          "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+          "https://blog.github.com/changelog/?label=community-engagement"
+        ]
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
         "added": 27,
         "changed": 0,
         "level": "minor",

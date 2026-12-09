@@ -2,6 +2,93 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 4
+      },
+      "date": "2026-12-09",
+      "pages": {
+        "added": [
+          "https://developers.cloudflare.com/agent-readiness/",
+          "https://developers.cloudflare.com/agent-readiness/features/",
+          "https://developers.cloudflare.com/agent-readiness/features/page-insights/",
+          "https://developers.cloudflare.com/agent-readiness/get-started/",
+          "https://developers.cloudflare.com/agent-readiness/platform/",
+          "https://developers.cloudflare.com/agent-readiness/platform/changelog/",
+          "https://developers.cloudflare.com/agents/tools/browser/"
+        ],
+        "changed": [
+          "https://developers.cloudflare.com/agent-memory/get-started/",
+          "https://developers.cloudflare.com/agent-setup/antigravity-cli/",
+          "https://developers.cloudflare.com/agent-setup/bionic/",
+          "https://developers.cloudflare.com/agent-setup/claude-code/",
+          "https://developers.cloudflare.com/agent-setup/codex/",
+          "https://developers.cloudflare.com/agent-setup/command-code/",
+          "https://developers.cloudflare.com/agent-setup/cursor/",
+          "https://developers.cloudflare.com/agent-setup/devin/",
+          "https://developers.cloudflare.com/agent-setup/droid/",
+          "https://developers.cloudflare.com/agent-setup/github-copilot/",
+          "https://developers.cloudflare.com/agent-setup/opencode/",
+          "https://developers.cloudflare.com/agent-setup/pi/",
+          "https://developers.cloudflare.com/agent-setup/vibe/",
+          "https://developers.cloudflare.com/agent-setup/visual-studio-code/",
+          "https://developers.cloudflare.com/agents/agent-class/agent-tools/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/autonomous-responses/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/chat-agents/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat/client-sdk/",
+          "https://developers.cloudflare.com/agents/agent-class/durable-execution/",
+          "https://developers.cloudflare.com/agents/agent-class/run-workflows/",
+          "https://developers.cloudflare.com/agents/agent-class/sub-agents/",
+          "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop/",
+          "https://developers.cloudflare.com/agents/examples/chat-agent/",
+          "https://developers.cloudflare.com/agents/examples/chatgpt-app/",
+          "https://developers.cloudflare.com/agents/examples/slack-agent/",
+          "https://developers.cloudflare.com/agents/examples/voice-agent/",
+          "https://developers.cloudflare.com/agents/getting-started/add-to-existing-project/",
+          "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime/",
+          "https://developers.cloudflare.com/agents/getting-started/quick-start/",
+          "https://developers.cloudflare.com/agents/getting-started/testing-your-agent/",
+          "https://developers.cloudflare.com/agents/harnesses/opencode/",
+          "https://developers.cloudflare.com/agents/harnesses/pi/",
+          "https://developers.cloudflare.com/agents/harnesses/think/",
+          "https://developers.cloudflare.com/agents/harnesses/think/lifecycle-hooks/",
+          "https://developers.cloudflare.com/agents/harnesses/think/tools/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/apis/client-api/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/",
+          "https://developers.cloudflare.com/agents/models/ai-sdk/",
+          "https://developers.cloudflare.com/agents/models/pi-ai/",
+          "https://developers.cloudflare.com/agents/platform/limits/",
+          "https://developers.cloudflare.com/agents/runtime/capabilities/",
+          "https://developers.cloudflare.com/agents/runtime/capabilities/sessions/",
+          "https://developers.cloudflare.com/agents/runtime/capabilities/streams/",
+          "https://developers.cloudflare.com/agents/runtime/lifecycle/job-queue/",
+          "https://developers.cloudflare.com/agents/runtime/observability/diagnostics-channels/",
+          "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk/",
+          "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime/",
+          "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai/"
+        ],
+        "counts": {
+          "added": 7,
+          "changed": 53,
+          "removed": 6,
+          "total": 299
+        },
+        "removed": [
+          "https://developers.cloudflare.com/ai-gateway/features/routing/auto-router/",
+          "https://developers.cloudflare.com/ai-gateway/features/routing/dynamic-routing/",
+          "https://developers.cloudflare.com/ai-gateway/features/routing/dynamic-routing/json-configuration/",
+          "https://developers.cloudflare.com/ai-gateway/features/routing/dynamic-routing/usage/",
+          "https://developers.cloudflare.com/ai-gateway/features/routing/model-aliases/",
+          "https://developers.cloudflare.com/ai-gateway/features/routing/multi-provider-routing/"
+        ]
+      },
+      "version": "2026.12.9"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",
