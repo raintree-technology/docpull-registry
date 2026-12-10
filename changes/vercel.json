@@ -7,6 +7,44 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/blog/edge-config-ultra-low-latency-data-at-the-edge",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/docs/connect/frameworks/chat-sdk",
+          "https://vercel.com/docs/connect/providers",
+          "https://vercel.com/docs/rest-api/projects/retrieve-a-list-of-projects",
+          "https://vercel.com/docs/workflows/concepts",
+          "https://vercel.com/kb/guide/background-workers-on-vercel",
+          "https://vercel.com/kb/guide/eve-vs-ai-sdk-agents-vs-workflowagent",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 16,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [

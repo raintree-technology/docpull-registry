@@ -7,6 +7,35 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [
+          "https://www.postgresql.org/developer/corereports/january2022_december2022/"
+        ],
+        "changed": [
+          "https://www.postgresql.org/",
+          "https://www.postgresql.org/community/",
+          "https://www.postgresql.org/download/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 3,
+          "removed": 1,
+          "total": 296
+        },
+        "removed": [
+          "https://www.postgresql.org/download/solaris/"
+        ]
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [],

@@ -7,6 +7,47 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/api/training/decisions-api",
+          "https://developers.openai.com/api/training/security-and-guardrails"
+        ],
+        "changed": [
+          "https://developers.openai.com/api/docs/deprecations",
+          "https://developers.openai.com/api/docs/guides/compaction",
+          "https://developers.openai.com/api/docs/guides/decisions",
+          "https://developers.openai.com/api/docs/guides/decisions-voice",
+          "https://developers.openai.com/api/docs/guides/google-cloud",
+          "https://developers.openai.com/api/docs/guides/moderation",
+          "https://developers.openai.com/api/docs/guides/prompt-caching",
+          "https://developers.openai.com/api/docs/guides/safety-best-practices",
+          "https://developers.openai.com/api/docs/guides/tools-file-search",
+          "https://developers.openai.com/api/docs/guides/websocket-mode",
+          "https://developers.openai.com/api/training",
+          "https://developers.openai.com/commerce/guides/accept-payments",
+          "https://developers.openai.com/llms.txt"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 13,
+          "removed": 2,
+          "total": 295
+        },
+        "removed": [
+          "https://developers.openai.com/ads/api-reference/insights",
+          "https://developers.openai.com/ads/reporting"
+        ]
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [],

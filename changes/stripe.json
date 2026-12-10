@@ -7,6 +7,60 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/apple-pay/interac"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/account/approvals",
+          "https://docs.stripe.com/accounts-v2/use-accounts-as-customers",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/atlas",
+          "https://docs.stripe.com/atlas/add-cofounder-after-incorporation",
+          "https://docs.stripe.com/atlas/indian-founder-guide",
+          "https://docs.stripe.com/atlas/signup",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/billing/contracts",
+          "https://docs.stripe.com/billing/subscriptions/subscription-schedules/use-cases",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-v1/use-cases/flat-fee-and-overages",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/recording-usage-api",
+          "https://docs.stripe.com/billing/testing/test-clocks/api-advanced-usage",
+          "https://docs.stripe.com/capital/api-integration",
+          "https://docs.stripe.com/capital/refills",
+          "https://docs.stripe.com/capital/replacements",
+          "https://docs.stripe.com/capital/reporting-and-reconciliation",
+          "https://docs.stripe.com/error-codes",
+          "https://docs.stripe.com/issuing/integration-guides/b2b-payments",
+          "https://docs.stripe.com/issuing/integration-guides/embedded-finance",
+          "https://docs.stripe.com/issuing/integration-guides/fleet",
+          "https://docs.stripe.com/keys",
+          "https://docs.stripe.com/keys/restricted-api-keys",
+          "https://docs.stripe.com/rate-limits"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 28,
+          "removed": 1,
+          "total": 296
+        },
+        "removed": [
+          "https://docs.stripe.com/atlas/fundraise-with-safes"
+        ]
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [

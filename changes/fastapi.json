@@ -2,6 +2,32 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://fastapi.tiangolo.com/reference/apirouter/",
+          "https://fastapi.tiangolo.com/reference/fastapi/",
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 158
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
         "added": 354,
         "changed": 0,
         "level": "minor",

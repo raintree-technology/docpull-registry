@@ -7,6 +7,35 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/project/benchmarking",
+          "https://bun.sh/docs/project/bindgen",
+          "https://bun.sh/docs/project/license",
+          "https://bun.sh/docs/runtime/check",
+          "https://bun.sh/docs/runtime/module-resolution",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 7,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [],

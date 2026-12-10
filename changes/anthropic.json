@@ -2,6 +2,86 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 1,
+        "level": "breaking",
+        "removed": 4
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/api/opentelemetry/spans",
+          "https://platform.claude.com/docs/en/manage-claude/project-tags",
+          "https://platform.claude.com/docs/en/manage-claude/user-profiles/check-eligibility"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/",
+          "https://platform.claude.com/cookbook",
+          "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+          "https://platform.claude.com/docs/en/about-claude/pricing",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+          "https://platform.claude.com/docs/en/api/beta/organization",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/plugins/list",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
+          "https://platform.claude.com/docs/en/build-with-claude/search-results",
+          "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/apply",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/authentication",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/scripting",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/using",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/overview",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/csharp",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/go",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/java",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/php",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript",
+          "https://platform.claude.com/docs/en/get-started",
+          "https://platform.claude.com/docs/en/manage-claude/access-transparency",
+          "https://platform.claude.com/docs/en/manage-claude/admin-api",
+          "https://platform.claude.com/docs/en/manage-claude/admin-api-keys",
+          "https://platform.claude.com/docs/en/manage-claude/analytics-api",
+          "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+          "https://platform.claude.com/docs/en/manage-claude/authentication",
+          "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-api",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-api-access",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-sessions",
+          "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
+          "https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/setup-console",
+          "https://platform.claude.com/docs/en/manage-claude/inference-hooks",
+          "https://platform.claude.com/docs/en/manage-claude/ip-allowlist",
+          "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing"
+        ],
+        "counts": {
+          "added": 3,
+          "changed": 65,
+          "removed": 3,
+          "total": 285
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/build-with-claude/compaction-on-demand",
+          "https://platform.claude.com/docs/en/managed-agents/memory",
+          "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5"
+        ]
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
         "added": 2,
         "changed": 0,
         "level": "breaking",

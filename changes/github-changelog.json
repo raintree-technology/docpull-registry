@@ -5,6 +5,69 @@
         "added": 1,
         "changed": 1,
         "level": "breaking",
+        "removed": 8
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+          "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+          "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+          "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+          "https://blog.github.com/changelog/?label=cli"
+        ],
+        "changed": [
+          "https://blog.github.com/",
+          "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+          "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+          "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+          "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=actions",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=projects-and-issues",
+          "https://blog.github.com/changelog/?label=supply-chain-security",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 9,
+          "changed": 21,
+          "removed": 9,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+          "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+          "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+          "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+          "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+          "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+          "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+          "https://blog.github.com/changelog/?label=ecosystem-and-accessibility",
+          "https://blog.github.com/changelog/?label=platform-governance"
+        ]
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 1,
+        "changed": 1,
+        "level": "breaking",
         "removed": 2
       },
       "date": "2026-12-09",

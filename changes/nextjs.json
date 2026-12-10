@@ -3,6 +3,31 @@
     {
       "claims": {
         "added": 0,
+        "changed": 1,
+        "level": "breaking",
+        "removed": 0
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/blog",
+          "https://nextjs.org/evals"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
         "changed": 0,
         "level": "none",
         "removed": 0

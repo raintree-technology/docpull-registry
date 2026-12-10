@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 6,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developer.hashicorp.com/boundary/cloud/self-managed-workers/register-self-managed-workers"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 298
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    }
+  ],
+  "name": "terraform"
+}

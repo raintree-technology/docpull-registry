@@ -1,0 +1,22 @@
+{
+  "description": "Claude plans and API pricing",
+  "docpull_version": "6.11.0",
+  "expected": {
+    "anthropic-com-pricing": {
+      "https://www.anthropic.com/pricing": "4af2d0aba8f69be47bf00fa7cfeb40848f8b7763840af5ed73ba356d3032b736"
+    }
+  },
+  "name": "anthropic-pricing",
+  "schema_version": 1,
+  "sources": [
+    {
+      "discovered_urls": [
+        "https://www.anthropic.com/pricing"
+      ],
+      "name": "anthropic-com-pricing",
+      "type": "auto",
+      "url": "https://www.anthropic.com/pricing"
+    }
+  ],
+  "version": "2026.12.10"
+}

@@ -7,6 +7,33 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.docker.com/ai/sandboxes/configuration/credentials/",
+          "https://docs.docker.com/ai/sandboxes/configuration/settings/",
+          "https://docs.docker.com/ai/sandboxes/customize/author/",
+          "https://docs.docker.com/ai/sandboxes/customize/use-kits/",
+          "https://docs.docker.com/ai/sandboxes/security/isolation/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [],

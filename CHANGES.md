@@ -1,9 +1,29 @@
 # What changed in the last 7 days
 
-Updated 2026-12-09.
+Updated 2026-12-10.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | `vercel` | 2026.12.10 | 16 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `terraform` | 2026.12.10 | 1 | 0 | 0 | minor (0 changed, 6 new, 0 gone) |
+| 2026-12-10 | `tailwindcss` | 2026.12.10 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `supabase` | 2026.12.10 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `stripe-pricing` | 2026.12.10 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `stripe` | 2026.12.10 | 28 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `python` | 2026.12.10 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `postgres` | 2026.12.10 | 3 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `openai` | 2026.12.10 | 13 | 2 | 2 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `nextjs` | 2026.12.10 | 3 | 0 | 0 | breaking (1 changed, 0 new, 0 gone) |
+| 2026-12-10 | `mcp` | 2026.12.10 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `kubernetes` | 2026.12.10 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `github-changelog` | 2026.12.10 | 21 | 9 | 9 | breaking (1 changed, 1 new, 8 gone) |
+| 2026-12-10 | `github-actions` | 2026.12.10 | 8 | 0 | 0 | breaking (0 changed, 0 new, 1 gone) |
+| 2026-12-10 | `fastapi` | 2026.12.10 | 4 | 0 | 0 | minor (0 changed, 1 new, 0 gone) |
+| 2026-12-10 | `docker` | 2026.12.10 | 5 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `cloudflare-workers` | 2026.12.10 | 39 | 0 | 0 | breaking (1 changed, 0 new, 1 gone) |
+| 2026-12-10 | `bun` | 2026.12.10 | 7 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-10 | `anthropic-pricing` | 2026.12.10 | 1 | 0 | 0 | minor (0 changed, 6 new, 0 gone) |
+| 2026-12-10 | `anthropic` | 2026.12.10 | 65 | 3 | 3 | breaking (1 changed, 1 new, 4 gone) |
 | 2026-12-09 | `vercel` | 2026.12.9 | 50 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-09 | `tailwindcss` | 2026.12.9 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-09 | `supabase` | 2026.12.9 | 260 | 0 | 0 | none (0 changed, 0 new, 0 gone) |

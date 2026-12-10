@@ -4,6 +4,36 @@
       "claims": {
         "added": 0,
         "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/expressions",
+          "https://docs.github.com/en/copilot",
+          "https://docs.github.com/en/copilot/concepts/billing/individual-plans",
+          "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github",
+          "https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli",
+          "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 8,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
         "level": "none",
         "removed": 0
       },

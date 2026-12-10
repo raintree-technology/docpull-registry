@@ -7,6 +7,50 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-10",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.python.org/3.13/download.html",
+          "https://docs.python.org/3.14/",
+          "https://docs.python.org/3.14/contents.html",
+          "https://docs.python.org/3.14/download.html",
+          "https://docs.python.org/3.14/glossary.html",
+          "https://docs.python.org/3.14/howto/index.html",
+          "https://docs.python.org/3.14/whatsnew/3.14.html",
+          "https://docs.python.org/3.15/",
+          "https://docs.python.org/3.15/archives/",
+          "https://docs.python.org/3.15/contents.html",
+          "https://docs.python.org/3.15/download.html",
+          "https://docs.python.org/3.16/",
+          "https://docs.python.org/3.16/contents.html",
+          "https://docs.python.org/3.16/download.html",
+          "https://docs.python.org/3.16/glossary.html",
+          "https://docs.python.org/3.16/howto/index.html",
+          "https://docs.python.org/3/library/annotationlib.html",
+          "https://docs.python.org/3/library/argparse.html",
+          "https://docs.python.org/3/library/concurrent.interpreters.html",
+          "https://docs.python.org/3/library/curses.html",
+          "https://docs.python.org/3/library/email.utils.html",
+          "https://docs.python.org/3/library/functools.html"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 22,
+          "removed": 0,
+          "total": 228
+        },
+        "removed": []
+      },
+      "version": "2026.12.10"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-09",
       "pages": {
         "added": [],
