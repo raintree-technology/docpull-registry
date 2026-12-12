@@ -7,6 +7,53 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-11",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/apple-pay",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/billing/revenue-recovery",
+          "https://docs.stripe.com/billing/scripts/item-handling",
+          "https://docs.stripe.com/billing/scripts/stripe-authored",
+          "https://docs.stripe.com/billing/subscriptions/prorations",
+          "https://docs.stripe.com/billing/subscriptions/trials",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/migration-guide",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/pricing-models",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/sdk-upgrade",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-v1/use-cases/flat-fee-and-overages",
+          "https://docs.stripe.com/billing/taxes/collect-taxes",
+          "https://docs.stripe.com/co-badged-cards-compliance",
+          "https://docs.stripe.com/get-started/account/checklist",
+          "https://docs.stripe.com/get-started/account/teams/roles"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 21,
+          "removed": 1,
+          "total": 296
+        },
+        "removed": [
+          "https://docs.stripe.com/changelog/2012-07-09/customers-no-longer-uncaptured-field"
+        ]
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-10",
       "pages": {
         "added": [

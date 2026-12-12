@@ -7,6 +7,38 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.docker.com/ai/sandboxes/cloud/local-vs-cloud/",
+          "https://docs.docker.com/ai/sandboxes/cloud/usage/",
+          "https://docs.docker.com/compose/install/",
+          "https://docs.docker.com/desktop/settings-and-maintenance/settings/",
+          "https://docs.docker.com/desktop/troubleshoot-and-support/troubleshoot/",
+          "https://docs.docker.com/docker-hub/image-library/search/",
+          "https://docs.docker.com/engine/install/debian/",
+          "https://docs.docker.com/engine/install/ubuntu/",
+          "https://docs.docker.com/engine/storage/drivers/select-storage-driver/",
+          "https://docs.docker.com/offload/install/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 10,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-10",
       "pages": {
         "added": [],

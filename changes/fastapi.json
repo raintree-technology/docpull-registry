@@ -7,6 +7,30 @@
         "level": "minor",
         "removed": 0
       },
+      "date": "2026-12-11",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 158
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
       "date": "2026-12-10",
       "pages": {
         "added": [],

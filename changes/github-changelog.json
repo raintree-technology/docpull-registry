@@ -2,6 +2,30 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-11",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+          "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 44
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 1,
         "level": "breaking",

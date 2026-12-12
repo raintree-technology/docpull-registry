@@ -3,6 +3,82 @@
     {
       "claims": {
         "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-11",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/connectors/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/plugins/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/skills/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/users/list",
+          "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+          "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+          "https://platform.claude.com/docs/en/build-with-claude/vision",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/scripting",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/using",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/libraries/openai-sdk",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/csharp",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/go",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/java",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/php",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior",
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript",
+          "https://platform.claude.com/docs/en/manage-claude/claude-tag-api",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-api-access",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-integration-patterns",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-org-data",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-sessions",
+          "https://platform.claude.com/docs/en/manage-claude/plugins-api",
+          "https://platform.claude.com/docs/en/managed-agents/dreams",
+          "https://platform.claude.com/docs/en/managed-agents/environments",
+          "https://platform.claude.com/docs/en/models/fable-5-1/overview",
+          "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+          "https://platform.claude.com/docs/en/models/fable-5/overview",
+          "https://platform.claude.com/docs/en/models/haiku-4-5/overview",
+          "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+          "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
+          "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
+          "https://platform.claude.com/docs/en/models/mythos-5/overview",
+          "https://platform.claude.com/docs/en/models/opus-4-5/overview",
+          "https://platform.claude.com/docs/en/models/opus-4-6/overview",
+          "https://platform.claude.com/docs/en/models/opus-4-7/overview",
+          "https://platform.claude.com/docs/en/models/opus-4-8/overview",
+          "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+          "https://platform.claude.com/docs/en/models/opus-5/overview",
+          "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+          "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+          "https://platform.claude.com/docs/en/models/sonnet-5/overview"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 50,
+          "removed": 1,
+          "total": 285
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5"
+        ]
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 1,
         "changed": 1,
         "level": "breaking",
         "removed": 4

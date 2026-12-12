@@ -3,6 +3,52 @@
     {
       "claims": {
         "added": 0,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.cloudflare.com/1.1.1.1/encryption/oblivious-dns-over-https/",
+          "https://developers.cloudflare.com/agent-memory/get-started/",
+          "https://developers.cloudflare.com/agents/agent-class/communication-channels/chat-sdk/",
+          "https://developers.cloudflare.com/agents/agent-class/run-workflows/",
+          "https://developers.cloudflare.com/agents/agent-class/sub-agents/",
+          "https://developers.cloudflare.com/agents/concepts/agentic-patterns/human-in-the-loop/",
+          "https://developers.cloudflare.com/agents/examples/chat-agent/",
+          "https://developers.cloudflare.com/agents/examples/chatgpt-app/",
+          "https://developers.cloudflare.com/agents/examples/slack-agent/",
+          "https://developers.cloudflare.com/agents/examples/voice-agent/",
+          "https://developers.cloudflare.com/agents/getting-started/learn-the-runtime/",
+          "https://developers.cloudflare.com/agents/getting-started/quick-start/",
+          "https://developers.cloudflare.com/agents/harnesses/opencode/",
+          "https://developers.cloudflare.com/agents/harnesses/pi/",
+          "https://developers.cloudflare.com/agents/harnesses/think/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/guides/build-codemode-mcp-server/",
+          "https://developers.cloudflare.com/agents/model-context-protocol/protocol/authorization/",
+          "https://developers.cloudflare.com/agents/tools/browser/",
+          "https://developers.cloudflare.com/agents/tools/codemode/ai-sdk/",
+          "https://developers.cloudflare.com/agents/tools/codemode/durable-runtime/",
+          "https://developers.cloudflare.com/agents/tools/codemode/tanstack-ai/",
+          "https://developers.cloudflare.com/agents/tools/filesystem/",
+          "https://developers.cloudflare.com/agents/tools/payments/mpp/accept-payments/",
+          "https://developers.cloudflare.com/ai-gateway/features/caching/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 24,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 0,
         "changed": 1,
         "level": "breaking",
         "removed": 1

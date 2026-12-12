@@ -7,6 +7,50 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons",
+          "https://vercel.com/changelog/discover-and-install-eve-integrations-from-the-cli",
+          "https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/changelog/vercel-connect-now-supports-linq",
+          "https://vercel.com/connect/nano-nets",
+          "https://vercel.com/connect/nasdaq",
+          "https://vercel.com/connect/needle",
+          "https://vercel.com/connect/plutus",
+          "https://vercel.com/docs/domains/custom-ssl-certificate",
+          "https://vercel.com/docs/rest-api/sdk/marketplace/update-resource-secrets",
+          "https://vercel.com/kb/guide/eve-vs-ai-sdk-agents-vs-workflowagent",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/kb/guide/migrate-cloudflare-workflows-to-vercel-workflows",
+          "https://vercel.com/kb/guide/vercel-sandbox-vs-e2b",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 22,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-10",
       "pages": {
         "added": [],

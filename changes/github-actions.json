@@ -4,6 +4,31 @@
       "claims": {
         "added": 0,
         "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/copilot",
+          "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.11"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
         "level": "breaking",
         "removed": 1
       },
