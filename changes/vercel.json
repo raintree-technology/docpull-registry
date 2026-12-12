@@ -11,6 +11,46 @@
       "pages": {
         "added": [],
         "changed": [
+          "https://vercel.com/changelog/improved-hard-caps-for-spend-management",
+          "https://vercel.com/docs/agent-resources/software-factory",
+          "https://vercel.com/docs/agent-resources/software-factory/ai-sdk",
+          "https://vercel.com/docs/agent-resources/software-factory/eve",
+          "https://vercel.com/docs/agent-resources/software-factory/flue",
+          "https://vercel.com/docs/agent-resources/software-factory/mastra",
+          "https://vercel.com/docs/agent-resources/workflows",
+          "https://vercel.com/docs/ai-sdk",
+          "https://vercel.com/kb/guide/background-workers-on-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/kb/guide/migrate-cloudflare-workflows-to-vercel-workflows",
+          "https://vercel.com/kb/guide/vercel-daemons-eve-agents",
+          "https://vercel.com/kb/guide/vercel-sandbox-vs-e2b",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 18,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.12"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
           "https://vercel.com/ai-gateway",
           "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons",
           "https://vercel.com/changelog/discover-and-install-eve-integrations-from-the-cli",

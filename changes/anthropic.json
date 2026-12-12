@@ -2,6 +2,40 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async",
+          "https://platform.claude.com/docs/en/api/opentelemetry/spans",
+          "https://platform.claude.com/docs/en/build-with-claude/effort",
+          "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
+          "https://platform.claude.com/docs/en/manage-claude/compliance-sessions",
+          "https://platform.claude.com/docs/en/manage-claude/opentelemetry",
+          "https://platform.claude.com/docs/en/manage-claude/opentelemetry/api",
+          "https://platform.claude.com/docs/en/release-notes/feed.xml",
+          "https://platform.claude.com/docs/en/release-notes/overview"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 12,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.12"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",

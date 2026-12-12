@@ -7,6 +7,39 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/agents/embedded",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/agentic-commerce/protocols/acp",
+          "https://docs.stripe.com/agentic-commerce/protocols/ucp",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 9,
+          "removed": 1,
+          "total": 295
+        },
+        "removed": [
+          "https://docs.stripe.com/agentic-commerce/concepts/catalog-feed/sftp-catalog-ingestion"
+        ]
+      },
+      "version": "2026.12.12"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-11",
       "pages": {
         "added": [

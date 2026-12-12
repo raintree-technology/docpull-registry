@@ -2,6 +2,29 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-12",
+      "pages": {
+        "added": [],
+        "changed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "removed": 1,
+          "total": 297
+        },
+        "removed": [
+          "https://developer.hashicorp.com/nomad/commands/volume/create"
+        ]
+      },
+      "version": "2026.12.12"
+    },
+    {
+      "claims": {
         "added": 6,
         "changed": 0,
         "level": "minor",

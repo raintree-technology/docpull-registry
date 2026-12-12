@@ -1,16 +1,31 @@
 # What changed in the last 7 days
 
-Updated 2026-12-11.
+Updated 2026-12-12.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | `vercel` | 2026.12.12 | 18 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `vercel` | 2026.12.11 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `terraform` | 2026.12.12 | 0 | 0 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `tailwindcss` | 2026.12.12 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `tailwindcss` | 2026.12.11 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `supabase` | 2026.12.11 | 260 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `stripe-pricing` | 2026.12.12 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `stripe` | 2026.12.12 | 9 | 0 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `python` | 2026.12.12 | 9 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `postgres` | 2026.12.12 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `openai` | 2026.12.12 | 12 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `nextjs` | 2026.12.12 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `kubernetes` | 2026.12.12 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `github-changelog` | 2026.12.12 | 21 | 4 | 4 | breaking (0 changed, 0 new, 3 gone) |
+| 2026-12-12 | `github-actions` | 2026.12.12 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `github-actions` | 2026.12.11 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `docker` | 2026.12.11 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `cloudflare-workers` | 2026.12.12 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `cloudflare-workers` | 2026.12.11 | 24 | 0 | 0 | breaking (0 changed, 0 new, 1 gone) |
+| 2026-12-12 | `bun` | 2026.12.12 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `bun` | 2026.12.11 | 6 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-12 | `anthropic` | 2026.12.12 | 12 | 0 | 0 | breaking (0 changed, 0 new, 1 gone) |
 | 2026-12-11 | `stripe-pricing` | 2026.12.11 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-11 | `stripe` | 2026.12.11 | 21 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-11 | `python` | 2026.12.11 | 14 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
