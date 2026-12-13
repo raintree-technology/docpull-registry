@@ -2,6 +2,29 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-13",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://platform.claude.com/docs/en/build-with-claude/token-counting"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.13"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "breaking",

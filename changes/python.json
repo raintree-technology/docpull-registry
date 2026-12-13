@@ -7,6 +7,38 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-13",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.python.org/3.14/contents.html",
+          "https://docs.python.org/3.14/download.html",
+          "https://docs.python.org/3.14/glossary.html",
+          "https://docs.python.org/3.15/archives/",
+          "https://docs.python.org/3.15/contents.html",
+          "https://docs.python.org/3.15/download.html",
+          "https://docs.python.org/3.16/contents.html",
+          "https://docs.python.org/3.16/download.html",
+          "https://docs.python.org/3.16/glossary.html",
+          "https://docs.python.org/3.16/whatsnew/3.16.html"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 10,
+          "removed": 0,
+          "total": 228
+        },
+        "removed": []
+      },
+      "version": "2026.12.13"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-12",
       "pages": {
         "added": [],

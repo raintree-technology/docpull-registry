@@ -1,9 +1,23 @@
 # What changed in the last 7 days
 
-Updated 2026-12-12.
+Updated 2026-12-13.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | `vercel-pricing` | 2026.12.13 | 1 | 0 | 0 | minor (0 changed, 25 new, 0 gone) |
+| 2026-12-13 | `vercel` | 2026.12.13 | 7 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `terraform` | 2026.12.13 | 0 | 1 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `tailwindcss` | 2026.12.13 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `supabase` | 2026.12.13 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `stripe` | 2026.12.13 | 5 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `python` | 2026.12.13 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `postgres` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `openai` | 2026.12.13 | 9 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `nextjs` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `kubernetes` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `cloudflare-workers` | 2026.12.13 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `bun` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-13 | `anthropic` | 2026.12.13 | 1 | 0 | 0 | minor (0 changed, 1 new, 0 gone) |
 | 2026-12-12 | `vercel` | 2026.12.12 | 18 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `vercel` | 2026.12.11 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-12 | `terraform` | 2026.12.12 | 0 | 0 | 1 | none (0 changed, 0 new, 0 gone) |

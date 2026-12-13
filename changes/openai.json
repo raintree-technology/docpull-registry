@@ -7,6 +7,37 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-13",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/guides/custom-voices",
+          "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
+          "https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object",
+          "https://developers.openai.com/api/docs/guides/tools-shell",
+          "https://developers.openai.com/api/docs/guides/tools-video-understanding",
+          "https://developers.openai.com/api/docs/guides/tools-web-search",
+          "https://developers.openai.com/api/docs/pricing",
+          "https://developers.openai.com/api/docs/quickstart"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 9,
+          "removed": 0,
+          "total": 295
+        },
+        "removed": []
+      },
+      "version": "2026.12.13"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-12",
       "pages": {
         "added": [],
