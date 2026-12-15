@@ -7,6 +7,32 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/project/bindgen",
+          "https://bun.sh/docs/runtime/check",
+          "https://bun.sh/docs/runtime/xml",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-13",
       "pages": {
         "added": [],

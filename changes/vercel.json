@@ -4,6 +4,53 @@
       "claims": {
         "added": 0,
         "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/docs/agent",
+          "https://vercel.com/docs/ai-sdk",
+          "https://vercel.com/docs/alerts",
+          "https://vercel.com/docs/deployments/claim-deployments",
+          "https://vercel.com/docs/functions",
+          "https://vercel.com/docs/pricing",
+          "https://vercel.com/docs/rest-api/rolling-release/get-the-active-rolling-release-information-for-a-project",
+          "https://vercel.com/kb",
+          "https://vercel.com/kb/enterprise",
+          "https://vercel.com/kb/guide/background-workers-on-vercel",
+          "https://vercel.com/kb/guide/eve-vs-ai-sdk-agents-vs-workflowagent",
+          "https://vercel.com/kb/guide/how-can-i-serve-multiple-projects-under-a-single-domain",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/kb/guide/migrate-cloudflare-workflows-to-vercel-workflows",
+          "https://vercel.com/kb/guide/vercel-daemons-eve-agents",
+          "https://vercel.com/kb/guide/vercel-sandbox-vs-e2b",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 25,
+          "removed": 0,
+          "total": 285
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
         "level": "none",
         "removed": 0
       },

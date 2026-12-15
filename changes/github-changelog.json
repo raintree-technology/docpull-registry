@@ -2,6 +2,50 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+          "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+        ],
+        "changed": [
+          "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+          "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=cli",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=models",
+          "https://blog.github.com/changelog/?label=projects-and-issues",
+          "https://blog.github.com/changelog/?label=supply-chain-security",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 16,
+          "removed": 2,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+          "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/"
+        ]
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "breaking",

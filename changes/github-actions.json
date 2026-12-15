@@ -7,6 +7,35 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/actions/how-tos/reuse-automations/create-workflow-templates",
+          "https://docs.github.com/en/copilot",
+          "https://docs.github.com/en/copilot/get-started/quickstart",
+          "https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll",
+          "https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories",
+          "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 7,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-12",
       "pages": {
         "added": [],

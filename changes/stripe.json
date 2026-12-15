@@ -2,6 +2,41 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/agentic-commerce/protocols/ucp/catalog-feed-discovery"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/atlas/incorporation-documents",
+          "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=mobile&platform=android",
+          "https://docs.stripe.com/billing/subscriptions/service-period-coupons",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital",
+          "https://docs.stripe.com/get-started/account/teams/roles"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 11,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

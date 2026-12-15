@@ -7,6 +7,42 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/docs/app/api-reference/config/next-config-js/logging",
+          "https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack",
+          "https://nextjs.org/docs/app/api-reference/file-conventions/instrumentation",
+          "https://nextjs.org/docs/app/getting-started/route-handlers",
+          "https://nextjs.org/docs/app/guides",
+          "https://nextjs.org/docs/app/guides/ai-agents",
+          "https://nextjs.org/docs/app/guides/analytics",
+          "https://nextjs.org/docs/app/guides/css-in-js",
+          "https://nextjs.org/docs/app/guides/environment-variables",
+          "https://nextjs.org/docs/app/guides/forms",
+          "https://nextjs.org/docs/app/guides/interactive-apps",
+          "https://nextjs.org/docs/app/guides/upgrading/version-16",
+          "https://nextjs.org/docs/pages/guides/internationalization"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 14,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-13",
       "pages": {
         "added": [],

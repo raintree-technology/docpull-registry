@@ -7,6 +7,35 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-15",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/how-dra-works/",
+          "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+          "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/",
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+          "https://kubernetes.io/docs/tutorials/stateless-application/guestbook/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 7,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.15"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-13",
       "pages": {
         "added": [],
