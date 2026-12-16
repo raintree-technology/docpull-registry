@@ -12,6 +12,38 @@
         "added": [],
         "changed": [
           "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/agentic-commerce/sellers/use-cases/booking",
+          "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/ucp",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/batch-api/supported-endpoints",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital/connect-integration",
+          "https://docs.stripe.com/capital/reporting-and-reconciliation"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 10,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
           "https://docs.stripe.com/accounts-v2/use-accounts-as-customers",
           "https://docs.stripe.com/ach-deprecated",
           "https://docs.stripe.com/agentic-commerce/agents/embedded",

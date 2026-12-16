@@ -9,6 +9,68 @@
       },
       "date": "2026-12-16",
       "pages": {
+        "added": [
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/",
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/environments/",
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/get-started/",
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/lifecycle/",
+          "https://docs.docker.com/ai/sandboxes-api/http-api/",
+          "https://docs.docker.com/ai/sandboxes-api/http-api/get-started/",
+          "https://docs.docker.com/desktop/features/vmm/",
+          "https://docs.docker.com/desktop/use-desktop/builds/",
+          "https://docs.docker.com/reference/api/sandboxes/legacy/"
+        ],
+        "changed": [
+          "https://docs.docker.com/agentic-platform/get-started/",
+          "https://docs.docker.com/ai/mcp-catalog-and-toolkit/catalog/",
+          "https://docs.docker.com/ai/mcp-catalog-and-toolkit/get-started/",
+          "https://docs.docker.com/ai/model-runner/get-started/",
+          "https://docs.docker.com/ai/sandboxes-api/",
+          "https://docs.docker.com/ai/sandboxes/customize/use-kits/",
+          "https://docs.docker.com/desktop/",
+          "https://docs.docker.com/desktop/settings-and-maintenance/settings/",
+          "https://docs.docker.com/desktop/troubleshoot-and-support/faqs/macfaqs/",
+          "https://docs.docker.com/desktop/troubleshoot-and-support/troubleshoot/",
+          "https://docs.docker.com/desktop/use-desktop/container/",
+          "https://docs.docker.com/desktop/use-desktop/images/",
+          "https://docs.docker.com/extensions/marketplace/",
+          "https://docs.docker.com/extensions/non-marketplace/",
+          "https://docs.docker.com/reference/api/ai-governance-audit-logs/latest/",
+          "https://docs.docker.com/reference/api/ai-governance/latest/",
+          "https://docs.docker.com/reference/api/dvp/latest/",
+          "https://docs.docker.com/reference/api/hub/latest/",
+          "https://docs.docker.com/reference/api/registry/latest/",
+          "https://docs.docker.com/reference/api/sandboxes/latest/"
+        ],
+        "counts": {
+          "added": 9,
+          "changed": 20,
+          "removed": 9,
+          "total": 299
+        },
+        "removed": [
+          "https://docs.docker.com/ai/docker-agent/features/cli/",
+          "https://docs.docker.com/ai/mcp-catalog-and-toolkit/",
+          "https://docs.docker.com/ai/sandboxes-api/authentication/",
+          "https://docs.docker.com/ai/sandboxes-api/concepts/",
+          "https://docs.docker.com/ai/sandboxes-api/get-started/",
+          "https://docs.docker.com/ai/sandboxes-api/install/",
+          "https://docs.docker.com/build-cloud/ci/",
+          "https://docs.docker.com/extensions/extensions-sdk/dev/usage/",
+          "https://docs.docker.com/extensions/private-marketplace/"
+        ]
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-16",
+      "pages": {
         "added": [],
         "changed": [
           "https://docs.docker.com/ai/sandboxes/customize/author/base-images/",

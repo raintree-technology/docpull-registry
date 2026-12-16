@@ -4,22 +4,39 @@ Updated 2026-12-16.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | `vercel` | 2026.12.16-2 | 58 | 0 | 0 | breaking (0 changed, 1 new, 1 gone) |
 | 2026-12-16 | `vercel` | 2026.12.16 | 53 | 2 | 2 | minor (0 changed, 4 new, 0 gone) |
+| 2026-12-16 | `tailwindcss` | 2026.12.16-2 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `tailwindcss` | 2026.12.16 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `supabase` | 2026.12.16-2 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `supabase` | 2026.12.16 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `stripe-pricing` | 2026.12.16-2 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `stripe-pricing` | 2026.12.16 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `stripe` | 2026.12.16-2 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `stripe` | 2026.12.16 | 18 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `python` | 2026.12.16-2 | 8 | 2 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `python` | 2026.12.16 | 21 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `postgres` | 2026.12.16-2 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `postgres` | 2026.12.16 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `openai` | 2026.12.16-2 | 6 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `openai` | 2026.12.16 | 50 | 2 | 2 | breaking (0 changed, 2 new, 1 gone) |
+| 2026-12-16 | `nextjs` | 2026.12.16-2 | 4 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `nextjs` | 2026.12.16 | 21 | 0 | 0 | breaking (17 changed, 0 new, 0 gone) |
+| 2026-12-16 | `kubernetes` | 2026.12.16-2 | 80 | 1 | 1 | minor (0 changed, 2 new, 0 gone) |
 | 2026-12-16 | `kubernetes` | 2026.12.16 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `github-changelog` | 2026.12.16-2 | 27 | 7 | 7 | breaking (0 changed, 2 new, 1 gone) |
 | 2026-12-16 | `github-changelog` | 2026.12.16 | 25 | 12 | 12 | breaking (0 changed, 8 new, 3 gone) |
+| 2026-12-16 | `github-actions` | 2026.12.16-2 | 4 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `github-actions` | 2026.12.16 | 19 | 0 | 0 | minor (0 changed, 2 new, 0 gone) |
 | 2026-12-16 | `fastapi` | 2026.12.16 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `docker` | 2026.12.16-2 | 20 | 9 | 9 | breaking (0 changed, 1 new, 1 gone) |
 | 2026-12-16 | `docker` | 2026.12.16 | 4 | 0 | 0 | breaking (0 changed, 1 new, 1 gone) |
+| 2026-12-16 | `cloudflare-workers` | 2026.12.16-2 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `cloudflare-workers` | 2026.12.16 | 41 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `bun` | 2026.12.16-2 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-16 | `bun` | 2026.12.16 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `aws-service-terms` | 2026.12.16 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-16 | `anthropic` | 2026.12.16-2 | 52 | 6 | 5 | breaking (0 changed, 1 new, 2 gone) |
 | 2026-12-16 | `anthropic` | 2026.12.16 | 155 | 1 | 1 | breaking (0 changed, 0 new, 1 gone) |
 | 2026-12-15 | `vercel` | 2026.12.15 | 25 | 0 | 0 | breaking (0 changed, 0 new, 1 gone) |
 | 2026-12-15 | `tailwindcss` | 2026.12.15 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |

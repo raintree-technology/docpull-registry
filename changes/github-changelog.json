@@ -2,6 +2,71 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+          "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+          "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+          "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+          "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "https://blog.github.com/changelog/?label=enterprise"
+        ],
+        "changed": [
+          "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+          "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+          "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+          "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+          "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=cli",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=models",
+          "https://blog.github.com/changelog/?label=projects-and-issues",
+          "https://blog.github.com/changelog/?label=supply-chain-security",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 7,
+          "changed": 27,
+          "removed": 7,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+          "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+          "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+          "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+        ]
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
         "added": 8,
         "changed": 0,
         "level": "breaking",

@@ -2,6 +2,34 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/fast-mode",
+          "https://developers.openai.com/api/docs/guides/rate-limits",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/quickstart"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 6,
+          "removed": 0,
+          "total": 295
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
         "added": 2,
         "changed": 0,
         "level": "breaking",

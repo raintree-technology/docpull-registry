@@ -13,6 +13,38 @@
         "changed": [
           "https://bun.sh/docs/bundler",
           "https://bun.sh/docs/bundler/fullstack",
+          "https://bun.sh/docs/runtime/bunfig",
+          "https://bun.sh/docs/runtime/child-process",
+          "https://bun.sh/docs/runtime/file-types",
+          "https://bun.sh/docs/runtime/http/error-handling",
+          "https://bun.sh/docs/runtime/jsx",
+          "https://bun.sh/docs/runtime/module-resolution",
+          "https://bun.sh/docs/runtime/shell",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 10,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/bundler/fullstack",
           "https://bun.sh/docs/runtime/check",
           "https://bun.sh/docs/runtime/debugger",
           "https://bun.sh/docs/runtime/diff",

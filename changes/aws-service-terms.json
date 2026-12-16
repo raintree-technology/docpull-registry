@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://aws.amazon.com/service-terms/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 1
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    }
+  ],
+  "name": "aws-service-terms"
+}

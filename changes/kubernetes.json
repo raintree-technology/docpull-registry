@@ -2,6 +2,82 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://kubernetes.io/releases/1.38/"
+        ],
+        "changed": [
+          "https://kubernetes.io/docs/concepts/architecture/nodes/",
+          "https://kubernetes.io/docs/concepts/cluster-administration/node-shutdown/",
+          "https://kubernetes.io/docs/concepts/cluster-administration/swap-memory-management/",
+          "https://kubernetes.io/docs/concepts/containers/container-environment/",
+          "https://kubernetes.io/docs/concepts/containers/images/",
+          "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/",
+          "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/device-plugins/",
+          "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/",
+          "https://kubernetes.io/docs/concepts/overview/working-with-objects/object-management/",
+          "https://kubernetes.io/docs/concepts/policy/limit-range/",
+          "https://kubernetes.io/docs/concepts/policy/resource-quotas/",
+          "https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/",
+          "https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/dra-api/",
+          "https://kubernetes.io/docs/concepts/resource-management/dynamic-resource-allocation/how-dra-works/",
+          "https://kubernetes.io/docs/concepts/resource-management/effective-pod-requests-limits/",
+          "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/",
+          "https://kubernetes.io/docs/concepts/security/pod-security-admission/",
+          "https://kubernetes.io/docs/concepts/security/pod-security-standards/",
+          "https://kubernetes.io/docs/concepts/services-networking/ingress/",
+          "https://kubernetes.io/docs/concepts/services-networking/service/",
+          "https://kubernetes.io/docs/concepts/storage/ephemeral-volumes/",
+          "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+          "https://kubernetes.io/docs/concepts/storage/volumes/",
+          "https://kubernetes.io/docs/concepts/workloads/compositepodgroup-api/lifecycle/",
+          "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+          "https://kubernetes.io/docs/concepts/workloads/podgroup-api/lifecycle/",
+          "https://kubernetes.io/docs/concepts/workloads/pods/",
+          "https://kubernetes.io/docs/concepts/workloads/workload-api/disruption-and-priority/",
+          "https://kubernetes.io/docs/concepts/workloads/workload-api/policies/",
+          "https://kubernetes.io/docs/concepts/workloads/workload-api/topology-aware-scheduling/",
+          "https://kubernetes.io/docs/contribute/generate-ref-docs/contribute-upstream/",
+          "https://kubernetes.io/docs/contribute/generate-ref-docs/release-generation/",
+          "https://kubernetes.io/docs/contribute/new-content/",
+          "https://kubernetes.io/docs/contribute/new-content/new-features/",
+          "https://kubernetes.io/docs/home/supported-doc-versions/",
+          "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+          "https://kubernetes.io/docs/reference/access-authn-authz/authorization/",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates-removed/",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/",
+          "https://kubernetes.io/docs/reference/glossary/",
+          "https://kubernetes.io/docs/reference/instrumentation/slis/",
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+          "https://kubernetes.io/docs/reference/kubectl/kubectl/",
+          "https://kubernetes.io/docs/reference/kubectl/quick-reference/",
+          "https://kubernetes.io/docs/reference/node/kernel-version-requirements/",
+          "https://kubernetes.io/docs/reference/scheduling/config/",
+          "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/",
+          "https://kubernetes.io/docs/reference/storage/volume-types/",
+          "https://kubernetes.io/docs/reference/using-api/",
+          "https://kubernetes.io/docs/reference/using-api/api-concepts/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 80,
+          "removed": 1,
+          "total": 299
+        },
+        "removed": [
+          "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_attach/"
+        ]
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

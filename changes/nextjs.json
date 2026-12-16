@@ -3,6 +3,32 @@
     {
       "claims": {
         "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/docs/app/guides/migrating",
+          "https://nextjs.org/docs/app/guides/migrating-to-cache-components",
+          "https://nextjs.org/docs/app/guides/migrating/from-vite"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 0,
         "changed": 17,
         "level": "breaking",
         "removed": 0

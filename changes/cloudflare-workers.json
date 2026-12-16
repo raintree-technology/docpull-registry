@@ -9,6 +9,30 @@
       },
       "date": "2026-12-16",
       "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.cloudflare.com/agents/models/",
+          "https://developers.cloudflare.com/workers/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
         "added": [
           "https://developers.cloudflare.com/agent-readiness/features/diagnostics/"
         ],

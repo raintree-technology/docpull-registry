@@ -9,6 +9,39 @@
       },
       "date": "2026-12-16",
       "pages": {
+        "added": [
+          "https://docs.python.org/3.15/glossary.html",
+          "https://docs.python.org/3.15/reference/index.html"
+        ],
+        "changed": [
+          "https://docs.python.org/3.14/download.html",
+          "https://docs.python.org/3.15/archives/",
+          "https://docs.python.org/3.15/download.html",
+          "https://docs.python.org/3.16/contents.html",
+          "https://docs.python.org/3.16/download.html",
+          "https://docs.python.org/3.16/glossary.html",
+          "https://docs.python.org/3.16/reference/index.html",
+          "https://docs.python.org/3.16/whatsnew/3.16.html"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 8,
+          "removed": 0,
+          "total": 230
+        },
+        "removed": []
+      },
+      "version": "2026.12.16-2"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
         "added": [],
         "changed": [
           "https://docs.python.org/3.14/contents.html",
