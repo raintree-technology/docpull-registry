@@ -3,6 +3,49 @@
     {
       "claims": {
         "added": 0,
+        "changed": 17,
+        "level": "breaking",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/blog",
+          "https://nextjs.org/docs/app/api-reference/config/next-config-js/distDir",
+          "https://nextjs.org/docs/app/api-reference/functions/image-response",
+          "https://nextjs.org/docs/messages/empty-generate-static-params",
+          "https://nextjs.org/docs/messages/google-font-display",
+          "https://nextjs.org/docs/messages/google-font-preconnect",
+          "https://nextjs.org/docs/messages/next-dynamic-modules",
+          "https://nextjs.org/docs/messages/next-script-for-ga",
+          "https://nextjs.org/docs/messages/no-async-client-component",
+          "https://nextjs.org/docs/messages/no-before-interactive-script-outside-document",
+          "https://nextjs.org/docs/messages/no-cache",
+          "https://nextjs.org/docs/messages/no-css-tags",
+          "https://nextjs.org/docs/messages/no-document-import-in-page",
+          "https://nextjs.org/docs/messages/no-duplicate-head",
+          "https://nextjs.org/docs/messages/no-head-element",
+          "https://nextjs.org/docs/messages/no-head-import-in-document",
+          "https://nextjs.org/docs/messages/no-html-link-for-pages",
+          "https://nextjs.org/docs/messages/no-sync-scripts",
+          "https://nextjs.org/docs/messages/no-unwanted-polyfillio",
+          "https://nextjs.org/docs/messages/url-deprecated"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 21,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
+        "added": 0,
         "changed": 0,
         "level": "none",
         "removed": 0

@@ -2,6 +2,46 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/accounts-v2/use-accounts-as-customers",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/agents/embedded",
+          "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/oauth",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/apple-pay/interac",
+          "https://docs.stripe.com/atlas/payments-business-bank",
+          "https://docs.stripe.com/billing/revenue-recovery/smart-retries",
+          "https://docs.stripe.com/billing/subscriptions/bank-transfer",
+          "https://docs.stripe.com/billing/subscriptions/cancel",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital",
+          "https://docs.stripe.com/get-started/account",
+          "https://docs.stripe.com/get-started/account/set-up",
+          "https://docs.stripe.com/keys",
+          "https://docs.stripe.com/keys/permissions-reference"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 18,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",

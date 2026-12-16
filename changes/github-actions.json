@@ -2,6 +2,47 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/api/pagelist/versions",
+          "https://docs.github.com/en",
+          "https://docs.github.com/en/actions/concepts/about-actions-policies",
+          "https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution",
+          "https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow",
+          "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/contexts",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+          "https://docs.github.com/en/billing/how-tos/set-up-payment/manage-payment-info",
+          "https://docs.github.com/en/copilot",
+          "https://docs.github.com/en/copilot/concepts/billing/individual-plans",
+          "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github",
+          "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review",
+          "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+          "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+          "https://docs.github.com/en/rest",
+          "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 19,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

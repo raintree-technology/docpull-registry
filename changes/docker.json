@@ -2,6 +2,32 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.docker.com/ai/sandboxes/customize/author/base-images/",
+          "https://docs.docker.com/reference/api/dvp/changelog/",
+          "https://docs.docker.com/reference/api/dvp/deprecated/",
+          "https://docs.docker.com/reference/api/dvp/latest/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

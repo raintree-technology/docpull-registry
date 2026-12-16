@@ -7,6 +7,50 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/bundler/fullstack",
+          "https://bun.sh/docs/runtime/check",
+          "https://bun.sh/docs/runtime/debugger",
+          "https://bun.sh/docs/runtime/diff",
+          "https://bun.sh/docs/runtime/http/websockets",
+          "https://bun.sh/docs/runtime/json5",
+          "https://bun.sh/docs/runtime/module-resolution",
+          "https://bun.sh/docs/runtime/networking/fetch",
+          "https://bun.sh/docs/runtime/networking/tcp",
+          "https://bun.sh/docs/runtime/redis",
+          "https://bun.sh/docs/runtime/s3",
+          "https://bun.sh/docs/runtime/secrets",
+          "https://bun.sh/docs/runtime/sql",
+          "https://bun.sh/docs/runtime/sqlite",
+          "https://bun.sh/docs/runtime/toml",
+          "https://bun.sh/docs/runtime/workers",
+          "https://bun.sh/docs/runtime/xml",
+          "https://bun.sh/docs/runtime/yaml",
+          "https://bun.sh/guides/runtime/delete-directory",
+          "https://bun.sh/guides/test/svelte-test",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 22,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-15",
       "pages": {
         "added": [],

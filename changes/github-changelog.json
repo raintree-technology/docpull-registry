@@ -2,6 +2,79 @@
   "entries": [
     {
       "claims": {
+        "added": 8,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 3
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+          "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+          "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+          "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+          "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+          "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+          "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+          "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+        ],
+        "changed": [
+          "https://blog.github.com/",
+          "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+          "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+          "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+          "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+          "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+          "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=cli",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=models",
+          "https://blog.github.com/changelog/?label=projects-and-issues",
+          "https://blog.github.com/changelog/?label=supply-chain-security",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 12,
+          "changed": 25,
+          "removed": 12,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+          "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+          "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+          "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+          "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+          "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+          "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+          "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+        ]
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "breaking",

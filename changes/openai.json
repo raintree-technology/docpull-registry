@@ -2,6 +2,84 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/api/docs/tokenizer",
+          "https://developers.openai.com/plugins/deploy/analytics"
+        ],
+        "changed": [
+          "https://developers.openai.com/api/docs/bots",
+          "https://developers.openai.com/api/docs/concepts",
+          "https://developers.openai.com/api/docs/deprecations",
+          "https://developers.openai.com/api/docs/guides/admin-apis",
+          "https://developers.openai.com/api/docs/guides/agent-evals",
+          "https://developers.openai.com/api/docs/guides/audio-understanding",
+          "https://developers.openai.com/api/docs/guides/background",
+          "https://developers.openai.com/api/docs/guides/chatgpt-api-credits",
+          "https://developers.openai.com/api/docs/guides/conversation-state",
+          "https://developers.openai.com/api/docs/guides/custom-voices",
+          "https://developers.openai.com/api/docs/guides/data-residency",
+          "https://developers.openai.com/api/docs/guides/daybreak",
+          "https://developers.openai.com/api/docs/guides/decisions-voice",
+          "https://developers.openai.com/api/docs/guides/embeddings",
+          "https://developers.openai.com/api/docs/guides/error-codes",
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+          "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
+          "https://developers.openai.com/api/docs/guides/live-conversations",
+          "https://developers.openai.com/api/docs/guides/live-delegation",
+          "https://developers.openai.com/api/docs/guides/migrate-to-responses",
+          "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+          "https://developers.openai.com/api/docs/guides/predicted-outputs",
+          "https://developers.openai.com/api/docs/guides/production-best-practices",
+          "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "https://developers.openai.com/api/docs/guides/promptfoo-codex",
+          "https://developers.openai.com/api/docs/guides/rate-limits",
+          "https://developers.openai.com/api/docs/guides/rbac",
+          "https://developers.openai.com/api/docs/guides/realtime-webrtc-warp",
+          "https://developers.openai.com/api/docs/guides/retrieval",
+          "https://developers.openai.com/api/docs/guides/speech-to-text",
+          "https://developers.openai.com/api/docs/guides/streaming-responses",
+          "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+          "https://developers.openai.com/api/docs/guides/tools-file-search",
+          "https://developers.openai.com/api/docs/guides/voice-latency-cost",
+          "https://developers.openai.com/api/docs/guides/voice-sip",
+          "https://developers.openai.com/api/docs/guides/voice-webrtc",
+          "https://developers.openai.com/api/docs/guides/voice-websockets",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/aws",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/github-actions",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/google-cloud",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/idira",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/kubernetes",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/microsoft-azure",
+          "https://developers.openai.com/api/docs/guides/workload-identity-federation/spiffe",
+          "https://developers.openai.com/api/docs/guides/your-data",
+          "https://developers.openai.com/api/docs/libraries/openai-cli",
+          "https://developers.openai.com/api/docs/pricing",
+          "https://developers.openai.com/api/reference/resources/beta/subresources/agents",
+          "https://developers.openai.com/commerce/specs/file-upload/products",
+          "https://developers.openai.com/plugins/deploy/submission"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 50,
+          "removed": 2,
+          "total": 295
+        },
+        "removed": [
+          "https://developers.openai.com/ads/campaign-targeting",
+          "https://developers.openai.com/ads/product-feeds"
+        ]
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "breaking",

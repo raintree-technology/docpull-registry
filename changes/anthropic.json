@@ -2,6 +2,82 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/",
+          "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/content-moderation",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/legal-summarization",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+          "https://platform.claude.com/docs/en/api/errors",
+          "https://platform.claude.com/docs/en/api/handle-errors",
+          "https://platform.claude.com/docs/en/api/migration-2026-10-21",
+          "https://platform.claude.com/docs/en/api/opentelemetry/spans",
+          "https://platform.claude.com/docs/en/api/overview",
+          "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+          "https://platform.claude.com/docs/en/build-with-claude/cache-diagnostics",
+          "https://platform.claude.com/docs/en/build-with-claude/citations",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/overview",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws",
+          "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+          "https://platform.claude.com/docs/en/build-with-claude/effort",
+          "https://platform.claude.com/docs/en/build-with-claude/fallback-credit"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 155,
+          "removed": 1,
+          "total": 285
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5"
+        ]
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",

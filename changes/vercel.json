@@ -2,6 +2,84 @@
   "entries": [
     {
       "claims": {
+        "added": 4,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-16",
+      "pages": {
+        "added": [
+          "https://vercel.com/blog/vercel-ai-sdk-3-3",
+          "https://vercel.com/docs/errors"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/blog/behind-the-scenes-of-vercels-infrastructure",
+          "https://vercel.com/blog/category/company-news",
+          "https://vercel.com/blog/edge-functions-generally-available",
+          "https://vercel.com/blog/gatsby-analytics",
+          "https://vercel.com/blog/how-to-build-scalable-ai-applications",
+          "https://vercel.com/blog/how-to-choose-the-best-rendering-strategy-for-your-app",
+          "https://vercel.com/blog/how-we-run-vercels-cdn-in-front-of-discourse",
+          "https://vercel.com/blog/model-context-protocol-mcp-explained",
+          "https://vercel.com/blog/page/2",
+          "https://vercel.com/blog/page/3",
+          "https://vercel.com/blog/zeit-is-now-vercel",
+          "https://vercel.com/changelog/fish-audio-models-now-available-on-ai-gateway-for-free",
+          "https://vercel.com/changelog/hypertune-integration-available-for-low-latency-experimentation",
+          "https://vercel.com/changelog/improved-hard-caps-for-spend-management",
+          "https://vercel.com/changelog/improved-monorepo-support-with-increased-projects-per-repository",
+          "https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free",
+          "https://vercel.com/changelog/mistral-large-3-now-available-on-vercel-ai-gateway",
+          "https://vercel.com/changelog/node-js-14-lts-is-now-available",
+          "https://vercel.com/changelog/node-js-18-lts-is-now-available",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/changelog/protected-preview-deployments-available-on-all-plans",
+          "https://vercel.com/changelog/vercel-connect-now-supports-linq",
+          "https://vercel.com/changelog/vercel-for-slack-now-in-public-beta",
+          "https://vercel.com/docs/ai-gateway/authentication-and-byok",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions/structured-outputs",
+          "https://vercel.com/docs/alerts",
+          "https://vercel.com/docs/chat-sdk/integrations/daemons",
+          "https://vercel.com/docs/cli",
+          "https://vercel.com/docs/functions",
+          "https://vercel.com/docs/git",
+          "https://vercel.com/docs/integrations/cms/makeswift",
+          "https://vercel.com/docs/mcp",
+          "https://vercel.com/docs/pricing",
+          "https://vercel.com/docs/rest-api/projects/retrieve-a-list-of-projects",
+          "https://vercel.com/docs/rest-api/projects/unpause-a-project",
+          "https://vercel.com/kb/ai",
+          "https://vercel.com/kb/ai-sdk",
+          "https://vercel.com/kb/cdn",
+          "https://vercel.com/kb/chat-sdk",
+          "https://vercel.com/kb/guide/background-workers-on-vercel",
+          "https://vercel.com/kb/guide/eve-vs-ai-sdk-agents-vs-workflowagent",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/kb/guide/migrate-cloudflare-workflows-to-vercel-workflows",
+          "https://vercel.com/kb/guide/vercel-daemons-eve-agents",
+          "https://vercel.com/kb/guide/vercel-sandbox-vs-e2b",
+          "https://vercel.com/kb/tanstack"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 53,
+          "removed": 2,
+          "total": 285
+        },
+        "removed": [
+          "https://vercel.com/docs/query/monitoring/quickstart",
+          "https://vercel.com/kb/guide/how-can-i-serve-multiple-projects-under-a-single-domain"
+        ]
+      },
+      "version": "2026.12.16"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "breaking",
