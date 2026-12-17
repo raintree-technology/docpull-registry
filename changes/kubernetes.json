@@ -7,6 +7,74 @@
         "level": "minor",
         "removed": 0
       },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [
+          "https://kubernetes.io/docs/reference/kubernetes-api/scheduling/composite-pod-group-v1beta1/"
+        ],
+        "changed": [
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/admissionregistration/mutating-admission-policy-binding-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/admissionregistration/mutating-admission-policy-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apiextensions/custom-resource-definition-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apiregistration/api-service-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apiserverinternal/storage-version-v1alpha1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apps/controller-revision-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apps/daemon-set-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/apps/deployment-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/autoscaling/horizontal-pod-autoscaler-v2/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/batch/cron-job-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/batch/job-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/certificates/certificate-signing-request-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/certificates/cluster-trust-bundle-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/coordination/lease-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/core/component-status-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/core/config-map-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/core/endpoints-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/definitions/api-group-v1-meta/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/definitions/api-resource-v1-meta/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/events/event-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/flowcontrol/flow-schema-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/flowcontrol/priority-level-configuration-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/lifecycle/eviction-request-v1alpha1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/lifecycle/eviction-v1alpha1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/networking/ingress-class-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/networking/ingress-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/networking/ip-address-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/node/runtime-class-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/policy/pod-disruption-budget-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/rbac/cluster-role-binding-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/rbac/cluster-role-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/resource/device-class-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/resource/device-taint-rule-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/scheduling/pod-group-v1beta1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/storage/csi-driver-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/storage/csi-node-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/storage/csi-storage-capacity-v1/",
+          "https://kubernetes.io/docs/reference/kubernetes-api/storagemigration/storage-version-migration-v1/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 42,
+          "removed": 1,
+          "total": 299
+        },
+        "removed": [
+          "https://kubernetes.io/docs/reference/kubernetes-api/scheduling/composite-pod-group-v1alpha3/"
+        ]
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
       "date": "2026-12-16",
       "pages": {
         "added": [

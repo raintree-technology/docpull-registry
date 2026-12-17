@@ -7,6 +7,36 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow",
+          "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets",
+          "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/metadata-syntax",
+          "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+          "https://docs.github.com/en/rest",
+          "https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 8,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-16",
       "pages": {
         "added": [],

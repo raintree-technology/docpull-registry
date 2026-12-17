@@ -1,0 +1,22 @@
+{
+  "description": "Vercel plans and usage pricing",
+  "docpull_version": "6.12.0",
+  "expected": {
+    "vercel-com-pricing": {
+      "https://vercel.com/pricing": "76cb926d6b48ff3407eb8a665a2d67fe3501266b9605caea9b54396e36112f70"
+    }
+  },
+  "name": "vercel-pricing",
+  "schema_version": 1,
+  "sources": [
+    {
+      "discovered_urls": [
+        "https://vercel.com/pricing"
+      ],
+      "name": "vercel-com-pricing",
+      "type": "auto",
+      "url": "https://vercel.com/pricing"
+    }
+  ],
+  "version": "2026.12.17"
+}

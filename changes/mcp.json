@@ -2,6 +2,41 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://modelcontextprotocol.io/community/interest-groups/tool-annotations",
+          "https://modelcontextprotocol.io/docs/2026-07-28/sdk",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/cli",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/configuration",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/load-testing",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/mcpdo",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/protocol-eras",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/security",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/tui",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/web",
+          "https://modelcontextprotocol.io/extensions/client-matrix"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 13,
+          "removed": 0,
+          "total": 215
+        },
+        "removed": []
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

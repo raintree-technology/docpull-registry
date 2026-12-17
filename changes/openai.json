@@ -2,6 +2,57 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 6
+      },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/ads/campaign-targeting",
+          "https://developers.openai.com/ads/conversion-tracking",
+          "https://developers.openai.com/ads/creative-assets",
+          "https://developers.openai.com/ads/hotel-feeds",
+          "https://developers.openai.com/ads/product-feeds"
+        ],
+        "changed": [
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/deprecations",
+          "https://developers.openai.com/api/docs/guides/agents-api/configuration",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted",
+          "https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
+          "https://developers.openai.com/api/docs/guides/agents-api/overview",
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/functions",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/vaults",
+          "https://developers.openai.com/api/docs/guides/daybreak",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/pricing",
+          "https://developers.openai.com/api/docs/quickstart",
+          "https://developers.openai.com/api/reference/resources/beta/subresources/agents",
+          "https://developers.openai.com/llms.txt"
+        ],
+        "counts": {
+          "added": 5,
+          "changed": 18,
+          "removed": 4,
+          "total": 296
+        },
+        "removed": [
+          "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
+          "https://developers.openai.com/api/docs/guides/graders",
+          "https://developers.openai.com/api/docs/guides/model-optimization",
+          "https://developers.openai.com/api/docs/guides/supervised-fine-tuning"
+        ]
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

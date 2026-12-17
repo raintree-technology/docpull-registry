@@ -2,6 +2,31 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/environments/",
+          "https://docs.docker.com/ai/sandboxes-api/go-sdk/lifecycle/",
+          "https://docs.docker.com/ai/sandboxes/configuration/settings/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "breaking",

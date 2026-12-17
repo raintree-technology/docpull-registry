@@ -2,6 +2,92 @@
   "entries": [
     {
       "claims": {
+        "added": 2,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust",
+          "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-plugins",
+          "https://platform.claude.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+          "https://platform.claude.com/docs/en/manage-claude/microsoft-foundry-data-handling",
+          "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/kubernetes/runc"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/",
+          "https://platform.claude.com/docs/en/about-claude/additional-resources",
+          "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+          "https://platform.claude.com/docs/en/about-claude/glossary",
+          "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+          "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model",
+          "https://platform.claude.com/docs/en/about-claude/models/migration-guide",
+          "https://platform.claude.com/docs/en/about-claude/models/model-ids-and-versions",
+          "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+          "https://platform.claude.com/docs/en/about-claude/pricing",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/commerce-agents",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/content-moderation",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/legal-summarization",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/overview",
+          "https://platform.claude.com/docs/en/about-claude/use-case-guides/ticket-routing",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-platform/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-combinations",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference"
+        ],
+        "counts": {
+          "added": 6,
+          "changed": 257,
+          "removed": 6,
+          "total": 286
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/api/beta/organization",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/plugins/list",
+          "https://platform.claude.com/docs/en/api/beta/organization/analytics/skills/list",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+          "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks",
+          "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2"
+        ]
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "breaking",

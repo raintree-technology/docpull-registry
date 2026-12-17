@@ -7,6 +7,39 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-17",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/bundler/fullstack",
+          "https://bun.sh/docs/bundler/html",
+          "https://bun.sh/docs/project/building-windows",
+          "https://bun.sh/docs/project/contributing",
+          "https://bun.sh/docs/runtime/bunfig",
+          "https://bun.sh/docs/runtime/cookies",
+          "https://bun.sh/docs/runtime/jsx",
+          "https://bun.sh/docs/runtime/redis",
+          "https://bun.sh/docs/runtime/s3",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 11,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.17"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-16",
       "pages": {
         "added": [],
