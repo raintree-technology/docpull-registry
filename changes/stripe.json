@@ -7,6 +7,86 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-18",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/ucp-checkout",
+          "https://docs.stripe.com/agentic-commerce/concepts/agent-identification",
+          "https://docs.stripe.com/billing/retention"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/account/approvals",
+          "https://docs.stripe.com/accounts-v2/use-accounts-as-customers",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/agents/embedded",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail/checkout",
+          "https://docs.stripe.com/api-includable-response-values",
+          "https://docs.stripe.com/api-versions",
+          "https://docs.stripe.com/atlas/add-cofounder-after-incorporation",
+          "https://docs.stripe.com/atlas/equity-terms",
+          "https://docs.stripe.com/batch-api/create",
+          "https://docs.stripe.com/billing/billing-apis",
+          "https://docs.stripe.com/billing/contracts/automatic-collection",
+          "https://docs.stripe.com/billing/customer",
+          "https://docs.stripe.com/billing/customer/balance",
+          "https://docs.stripe.com/billing/retention/performance",
+          "https://docs.stripe.com/billing/retention/rules",
+          "https://docs.stripe.com/billing/revenue-recovery/smart-retries",
+          "https://docs.stripe.com/billing/scripts/customer-balance",
+          "https://docs.stripe.com/billing/scripts/discount-calculation",
+          "https://docs.stripe.com/billing/scripts/item-handling",
+          "https://docs.stripe.com/billing/scripts/stripe-authored/discount-calculation",
+          "https://docs.stripe.com/billing/subscriptions/au-becs-debit",
+          "https://docs.stripe.com/billing/subscriptions/bank-transfer",
+          "https://docs.stripe.com/billing/subscriptions/billing-cycle",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=elements&api-integration=checkout",
+          "https://docs.stripe.com/billing/subscriptions/build-subscriptions?payment-ui=elements&api-integration=paymentintents",
+          "https://docs.stripe.com/billing/subscriptions/change-price",
+          "https://docs.stripe.com/billing/subscriptions/consolidate-subscription-invoices",
+          "https://docs.stripe.com/billing/subscriptions/coupons",
+          "https://docs.stripe.com/billing/subscriptions/prebilling",
+          "https://docs.stripe.com/billing/subscriptions/subscription-schedules",
+          "https://docs.stripe.com/billing/subscriptions/third-party-payment-processing",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/billing/subscriptions/webhooks",
+          "https://docs.stripe.com/billing/taxes/collect-taxes",
+          "https://docs.stripe.com/billing/testing",
+          "https://docs.stripe.com/capital/getting-started/enable-financial-account-payouts",
+          "https://docs.stripe.com/capital/import-non-stripe-data",
+          "https://docs.stripe.com/capital/promotional-tile",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing-application",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing-manual-payment",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing-promotion",
+          "https://docs.stripe.com/customer-management/activate-no-code-customer-portal",
+          "https://docs.stripe.com/customer-management/cancellation-page",
+          "https://docs.stripe.com/customer-management/configure-portal",
+          "https://docs.stripe.com/customer-management/integrate-customer-portal"
+        ],
+        "counts": {
+          "added": 3,
+          "changed": 56,
+          "removed": 3,
+          "total": 296
+        },
+        "removed": [
+          "https://docs.stripe.com/changelog/2012-02-23/fields-null-values-included-api-responses",
+          "https://docs.stripe.com/changelog/2012-03-25/customers-no-longer-next-recurring-charge-field",
+          "https://docs.stripe.com/changelog/2012-06-18/tokens-no-longer-amount-currency-fields"
+        ]
+      },
+      "version": "2026.12.18"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-17",
       "pages": {
         "added": [],

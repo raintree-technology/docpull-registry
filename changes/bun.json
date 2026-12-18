@@ -7,6 +7,39 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-18",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/bundler/fullstack",
+          "https://bun.sh/docs/runtime/bunfig",
+          "https://bun.sh/docs/runtime/check",
+          "https://bun.sh/docs/runtime/cron",
+          "https://bun.sh/docs/runtime/environment-variables",
+          "https://bun.sh/docs/runtime/jsx",
+          "https://bun.sh/docs/runtime/networking/tcp",
+          "https://bun.sh/docs/runtime/nodejs-compat",
+          "https://bun.sh/guides/runtime/build-time-constants",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 11,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.18"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-17",
       "pages": {
         "added": [],

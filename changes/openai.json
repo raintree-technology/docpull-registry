@@ -2,6 +2,52 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-18",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes",
+          "https://developers.openai.com/plugins/build/managed-authorization"
+        ],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/events",
+          "https://developers.openai.com/api/docs/guides/flex-processing",
+          "https://developers.openai.com/api/docs/guides/live",
+          "https://developers.openai.com/api/docs/guides/live-conversations",
+          "https://developers.openai.com/api/docs/guides/realtime-webrtc-warp",
+          "https://developers.openai.com/api/docs/guides/tools-web-search",
+          "https://developers.openai.com/api/docs/guides/voice-latency-cost",
+          "https://developers.openai.com/api/docs/guides/voice-server-controls",
+          "https://developers.openai.com/api/docs/guides/voice-webrtc",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/pricing",
+          "https://developers.openai.com/api/docs/quickstart",
+          "https://developers.openai.com/api/reference/resources/beta/subresources/agents",
+          "https://developers.openai.com/codex",
+          "https://developers.openai.com/showcase",
+          "https://developers.openai.com/training"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 18,
+          "removed": 2,
+          "total": 296
+        },
+        "removed": [
+          "https://developers.openai.com/ads/conversion-tracking",
+          "https://developers.openai.com/ads/hotel-feeds"
+        ]
+      },
+      "version": "2026.12.18"
+    },
+    {
+      "claims": {
         "added": 2,
         "changed": 0,
         "level": "breaking",

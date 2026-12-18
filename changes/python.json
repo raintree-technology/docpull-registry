@@ -7,6 +7,66 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-18",
+      "pages": {
+        "added": [
+          "https://docs.python.org/3.14/reference/index.html"
+        ],
+        "changed": [
+          "https://docs.python.org/3.14/download.html",
+          "https://docs.python.org/3.15/archives/",
+          "https://docs.python.org/3.15/contents.html",
+          "https://docs.python.org/3.15/download.html",
+          "https://docs.python.org/3.16/contents.html",
+          "https://docs.python.org/3.16/download.html",
+          "https://docs.python.org/3/genindex-A.html",
+          "https://docs.python.org/3/genindex-B.html",
+          "https://docs.python.org/3/genindex-C.html",
+          "https://docs.python.org/3/genindex-D.html",
+          "https://docs.python.org/3/genindex-E.html",
+          "https://docs.python.org/3/genindex-F.html",
+          "https://docs.python.org/3/genindex-G.html",
+          "https://docs.python.org/3/genindex-H.html",
+          "https://docs.python.org/3/genindex-I.html",
+          "https://docs.python.org/3/genindex-K.html",
+          "https://docs.python.org/3/genindex-L.html",
+          "https://docs.python.org/3/genindex-M.html",
+          "https://docs.python.org/3/genindex-N.html",
+          "https://docs.python.org/3/genindex-O.html",
+          "https://docs.python.org/3/genindex-P.html",
+          "https://docs.python.org/3/genindex-R.html",
+          "https://docs.python.org/3/genindex-S.html",
+          "https://docs.python.org/3/genindex-Symbols.html",
+          "https://docs.python.org/3/genindex-T.html",
+          "https://docs.python.org/3/genindex-U.html",
+          "https://docs.python.org/3/genindex-V.html",
+          "https://docs.python.org/3/genindex-W.html",
+          "https://docs.python.org/3/genindex-X.html",
+          "https://docs.python.org/3/genindex-Y.html",
+          "https://docs.python.org/3/genindex-Z.html",
+          "https://docs.python.org/3/genindex-_.html",
+          "https://docs.python.org/3/genindex-all.html"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 33,
+          "removed": 2,
+          "total": 229
+        },
+        "removed": [
+          "https://docs.python.org/3.15/glossary.html",
+          "https://docs.python.org/3.15/reference/index.html"
+        ]
+      },
+      "version": "2026.12.18"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-17",
       "pages": {
         "added": [],
