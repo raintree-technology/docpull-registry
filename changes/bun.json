@@ -2,6 +2,42 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [
+          "https://bun.sh/blog/release-notes/bun-v1.5.0",
+          "https://bun.sh/docs/compiler/aot"
+        ],
+        "changed": [
+          "https://bun.sh/",
+          "https://bun.sh/blog",
+          "https://bun.sh/docs/bundler",
+          "https://bun.sh/docs/lint",
+          "https://bun.sh/docs/runtime/check",
+          "https://bun.sh/get",
+          "https://bun.sh/package-manager",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 8,
+          "removed": 2,
+          "total": 271
+        },
+        "removed": [
+          "https://bun.sh/blog/bun-v1.4.5",
+          "https://bun.sh/guides/binary/blob-to-string"
+        ]
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

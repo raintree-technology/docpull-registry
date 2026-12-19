@@ -2,6 +2,88 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis",
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review",
+          "https://developers.openai.com/api/reference/resources/beta/subresources/agents/methods/create"
+        ],
+        "changed": [
+          "https://developers.openai.com/ads/conversions-api",
+          "https://developers.openai.com/api/docs/assistants/migration",
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/guides/admin-apis",
+          "https://developers.openai.com/api/docs/guides/agents-api/configuration",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/files",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted",
+          "https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
+          "https://developers.openai.com/api/docs/guides/agents-api/observability",
+          "https://developers.openai.com/api/docs/guides/agents-api/overview",
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/events",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/manage",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/outcomes",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/functions",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/plugins",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/vaults",
+          "https://developers.openai.com/api/docs/guides/agents/define-agents",
+          "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals",
+          "https://developers.openai.com/api/docs/guides/agents/integrations-observability",
+          "https://developers.openai.com/api/docs/guides/agents/models",
+          "https://developers.openai.com/api/docs/guides/agents/orchestration",
+          "https://developers.openai.com/api/docs/guides/agents/quickstart",
+          "https://developers.openai.com/api/docs/guides/agents/running-agents",
+          "https://developers.openai.com/api/docs/guides/agents/sandboxes",
+          "https://developers.openai.com/api/docs/guides/amazon-bedrock",
+          "https://developers.openai.com/api/docs/guides/api-keys",
+          "https://developers.openai.com/api/docs/guides/async-tool-calling",
+          "https://developers.openai.com/api/docs/guides/audio-chat-completions",
+          "https://developers.openai.com/api/docs/guides/audio-understanding",
+          "https://developers.openai.com/api/docs/guides/background",
+          "https://developers.openai.com/api/docs/guides/batch",
+          "https://developers.openai.com/api/docs/guides/chatkit",
+          "https://developers.openai.com/api/docs/guides/citation-formatting",
+          "https://developers.openai.com/api/docs/guides/code-generation",
+          "https://developers.openai.com/api/docs/guides/compaction",
+          "https://developers.openai.com/api/docs/guides/content-provenance",
+          "https://developers.openai.com/api/docs/guides/conversation-state",
+          "https://developers.openai.com/api/docs/guides/csam-classifier",
+          "https://developers.openai.com/api/docs/guides/custom-voices",
+          "https://developers.openai.com/api/docs/guides/data-residency",
+          "https://developers.openai.com/api/docs/guides/decisions"
+        ],
+        "counts": {
+          "added": 4,
+          "changed": 155,
+          "removed": 4,
+          "total": 296
+        },
+        "removed": [
+          "https://developers.openai.com/ads/campaign-targeting",
+          "https://developers.openai.com/ads/creative-assets",
+          "https://developers.openai.com/ads/product-feeds",
+          "https://developers.openai.com/api/reference/resources/beta/subresources/agents"
+        ]
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "breaking",

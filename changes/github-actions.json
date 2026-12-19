@@ -7,6 +7,41 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [
+          "https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps"
+        ],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/actions",
+          "https://docs.github.com/en/actions/concepts/security/openid-connect",
+          "https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys",
+          "https://docs.github.com/en/copilot/concepts/billing/individual-plans",
+          "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github",
+          "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+          "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+          "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 9,
+          "removed": 1,
+          "total": 289
+        },
+        "removed": [
+          "https://docs.github.com/en/actions/tutorials/manage-your-work/add-labels-to-issues"
+        ]
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-17",
       "pages": {
         "added": [],

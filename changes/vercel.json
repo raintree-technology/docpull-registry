@@ -2,6 +2,91 @@
   "entries": [
     {
       "claims": {
+        "added": 30,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 56
+      },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [
+          "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+          "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "https://vercel.com/storage/blob"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/ai-gateway/models.md",
+          "https://vercel.com/ai-sdk",
+          "https://vercel.com/careers",
+          "https://vercel.com/changelog",
+          "https://vercel.com/changelog.md",
+          "https://vercel.com/changelog/sitemap.md",
+          "https://vercel.com/contact/sales",
+          "https://vercel.com/customers",
+          "https://vercel.com/docs/ai-gateway",
+          "https://vercel.com/docs/ai-gateway.md",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/custom-reporting",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/responses",
+          "https://vercel.com/docs/ai-gateway/token-pass",
+          "https://vercel.com/docs/background-workers",
+          "https://vercel.com/docs/bot-management",
+          "https://vercel.com/docs/bot-management.md",
+          "https://vercel.com/docs/cli",
+          "https://vercel.com/docs/daemons",
+          "https://vercel.com/docs/daemons.md",
+          "https://vercel.com/docs/graph.json",
+          "https://vercel.com/docs/incremental-static-regeneration.md",
+          "https://vercel.com/docs/integrations",
+          "https://vercel.com/docs/limits",
+          "https://vercel.com/docs/limits.md",
+          "https://vercel.com/docs/migrate",
+          "https://vercel.com/docs/networking",
+          "https://vercel.com/docs/plans",
+          "https://vercel.com/docs/production-checklist",
+          "https://vercel.com/docs/rest-api",
+          "https://vercel.com/docs/rest-api.md",
+          "https://vercel.com/docs/rest-api/sdk",
+          "https://vercel.com/docs/sandbox",
+          "https://vercel.com/docs/sandbox.md",
+          "https://vercel.com/docs/sitemap.md",
+          "https://vercel.com/docs/taxonomy.json",
+          "https://vercel.com/enterprise",
+          "https://vercel.com/enterprise.md",
+          "https://vercel.com/eve",
+          "https://vercel.com/for/design-engineering",
+          "https://vercel.com/for/retail.md",
+          "https://vercel.com/login",
+          "https://vercel.com/marketplace",
+          "https://vercel.com/openapi.json",
+          "https://vercel.com/oss",
+          "https://vercel.com/oss.md",
+          "https://vercel.com/products/observability",
+          "https://vercel.com/products/previews",
+          "https://vercel.com/startups"
+        ],
+        "counts": {
+          "added": 5,
+          "changed": 49,
+          "removed": 7,
+          "total": 284
+        },
+        "removed": [
+          "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+          "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/budgets",
+          "https://vercel.com/pricing",
+          "https://vercel.com/pricing.md"
+        ]
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
         "added": 20,
         "changed": 2,
         "level": "breaking",

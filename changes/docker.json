@@ -4,6 +4,53 @@
       "claims": {
         "added": 1,
         "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [
+          "https://docs.docker.com/ai-governance/organization/audit/insights/",
+          "https://docs.docker.com/ai-governance/organization/manage-governance/",
+          "https://docs.docker.com/docker-hub/image-library/security-metadata/"
+        ],
+        "changed": [
+          "https://docs.docker.com/ai-governance/organization/",
+          "https://docs.docker.com/ai-governance/organization/audit/view-export/",
+          "https://docs.docker.com/ai-governance/organization/get-started/",
+          "https://docs.docker.com/docker-hub/image-library/",
+          "https://docs.docker.com/docker-hub/image-library/trusted-content/",
+          "https://docs.docker.com/sandboxes-web/",
+          "https://docs.docker.com/sandboxes-web/sandboxes/",
+          "https://docs.docker.com/sandboxes/lifecycle/",
+          "https://docs.docker.com/security/authentication/",
+          "https://docs.docker.com/security/authentication/single-sign-on/",
+          "https://docs.docker.com/security/authentication/single-sign-on/connect/",
+          "https://docs.docker.com/security/provisioning/domain-management/",
+          "https://docs.docker.com/security/provisioning/just-in-time/",
+          "https://docs.docker.com/security/provisioning/scim/",
+          "https://docs.docker.com/security/provisioning/scim/group-mapping/",
+          "https://docs.docker.com/security/provisioning/scim/provision-scim/",
+          "https://docs.docker.com/subscription-billing/manage/payment-method/",
+          "https://docs.docker.com/subscription-billing/plans/docker-sandboxes/"
+        ],
+        "counts": {
+          "added": 3,
+          "changed": 18,
+          "removed": 2,
+          "total": 300
+        },
+        "removed": [
+          "https://docs.docker.com/ai/compose/models-and-compose/",
+          "https://docs.docker.com/dhi/how-to/build/"
+        ]
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
+        "added": 1,
+        "changed": 0,
         "level": "breaking",
         "removed": 3
       },

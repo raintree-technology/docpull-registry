@@ -7,6 +7,47 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-19",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/agentic-commerce/protocols/ucp/catalog-feed-discovery",
+          "https://docs.stripe.com/atlas/equity-terms",
+          "https://docs.stripe.com/billing/contracts",
+          "https://docs.stripe.com/billing/contracts/automatic-collection",
+          "https://docs.stripe.com/billing/customer/tax-ids",
+          "https://docs.stripe.com/billing/multi-entity-business",
+          "https://docs.stripe.com/billing/scripts/author-your-own",
+          "https://docs.stripe.com/billing/scripts/stripe-authored",
+          "https://docs.stripe.com/billing/subscriptions/mixed-interval",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/alerts",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/meters/configure",
+          "https://docs.stripe.com/billing/subscriptions/usage-based/monitor",
+          "https://docs.stripe.com/billing/testing/test-clocks/api-advanced-usage",
+          "https://docs.stripe.com/payments/checkout/pricing-table"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 19,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.19"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-18",
       "pages": {
         "added": [
