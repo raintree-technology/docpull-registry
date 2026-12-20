@@ -7,6 +7,29 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-20",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 257
+        },
+        "removed": []
+      },
+      "version": "2026.12.20"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-19",
       "pages": {
         "added": [],

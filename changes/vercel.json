@@ -2,6 +2,56 @@
   "entries": [
     {
       "claims": {
+        "added": 13,
+        "changed": 5,
+        "level": "breaking",
+        "removed": 21
+      },
+      "date": "2026-12-20",
+      "pages": {
+        "added": [
+          "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/ai-gateway/models.md",
+          "https://vercel.com/ai-sdk",
+          "https://vercel.com/careers",
+          "https://vercel.com/changelog",
+          "https://vercel.com/changelog.md",
+          "https://vercel.com/changelog/sitemap.md",
+          "https://vercel.com/docs/graph.json",
+          "https://vercel.com/docs/rest-api.md",
+          "https://vercel.com/docs/sandbox",
+          "https://vercel.com/docs/sandbox.md",
+          "https://vercel.com/docs/sitemap.md",
+          "https://vercel.com/docs/webhooks",
+          "https://vercel.com/docs/webhooks.md",
+          "https://vercel.com/for/design-engineering",
+          "https://vercel.com/for/platforms.md",
+          "https://vercel.com/kb/sitemap.md",
+          "https://vercel.com/openapi.json",
+          "https://vercel.com/oss",
+          "https://vercel.com/oss.md",
+          "https://vercel.com/products/previews",
+          "https://vercel.com/signup"
+        ],
+        "counts": {
+          "added": 2,
+          "changed": 22,
+          "removed": 2,
+          "total": 284
+        },
+        "removed": [
+          "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+          "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway"
+        ]
+      },
+      "version": "2026.12.20"
+    },
+    {
+      "claims": {
         "added": 30,
         "changed": 0,
         "level": "breaking",

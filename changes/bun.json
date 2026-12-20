@@ -2,6 +2,33 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-20",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/bundler/fullstack",
+          "https://bun.sh/docs/bundler/html",
+          "https://bun.sh/docs/lint",
+          "https://bun.sh/docs/runtime/file-io",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.20"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",
