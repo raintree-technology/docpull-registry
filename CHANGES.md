@@ -1,9 +1,23 @@
 # What changed in the last 7 days
 
-Updated 2026-12-20.
+Updated 2026-12-21.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | `vercel` | 2026.12.21 | 192 | 16 | 15 | breaking (2 changed, 29 new, 21 gone) |
+| 2026-12-21 | `tailwindcss` | 2026.12.21 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `supabase` | 2026.12.21 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `stripe` | 2026.12.21 | 5 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `python` | 2026.12.21 | 15 | 1 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `postgres` | 2026.12.21 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `openai` | 2026.12.21 | 13 | 0 | 0 | breaking (0 changed, 0 new, 1 gone) |
+| 2026-12-21 | `nextjs` | 2026.12.21 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `kubernetes` | 2026.12.21 | 2 | 0 | 0 | breaking (1 changed, 0 new, 0 gone) |
+| 2026-12-21 | `github-changelog` | 2026.12.21 | 24 | 2 | 2 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `fastapi` | 2026.12.21 | 1 | 0 | 0 | minor (0 changed, 1 new, 0 gone) |
+| 2026-12-21 | `cloudflare-workers` | 2026.12.21 | 24 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `bun` | 2026.12.21 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-21 | `anthropic` | 2026.12.21 | 56 | 1 | 1 | breaking (0 changed, 0 new, 2 gone) |
 | 2026-12-20 | `vercel` | 2026.12.20 | 22 | 2 | 2 | breaking (5 changed, 13 new, 21 gone) |
 | 2026-12-20 | `tailwindcss` | 2026.12.20 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-20 | `supabase` | 2026.12.20 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
@@ -117,20 +131,6 @@ Updated 2026-12-20.
 | 2026-12-15 | `cloudflare-workers` | 2026.12.15 | 24 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-15 | `bun` | 2026.12.15 | 4 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-15 | `anthropic` | 2026.12.15 | 41 | 0 | 0 | minor (0 changed, 1 new, 0 gone) |
-| 2026-12-13 | `vercel-pricing` | 2026.12.13 | 1 | 0 | 0 | minor (0 changed, 25 new, 0 gone) |
-| 2026-12-13 | `vercel` | 2026.12.13 | 7 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `terraform` | 2026.12.13 | 0 | 1 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `tailwindcss` | 2026.12.13 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `supabase` | 2026.12.13 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `stripe` | 2026.12.13 | 5 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `python` | 2026.12.13 | 10 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `postgres` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `openai` | 2026.12.13 | 9 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `nextjs` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `kubernetes` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `cloudflare-workers` | 2026.12.13 | 22 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `bun` | 2026.12.13 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
-| 2026-12-13 | `anthropic` | 2026.12.13 | 1 | 0 | 0 | minor (0 changed, 1 new, 0 gone) |
 
 Per-pack history with the changed URLs: `changes/<pack>.json`. Claim counts come from
 digests; no page content or values are published.

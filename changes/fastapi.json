@@ -2,6 +2,29 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-21",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://fastapi.tiangolo.com/release-notes/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 158
+        },
+        "removed": []
+      },
+      "version": "2026.12.21"
+    },
+    {
+      "claims": {
         "added": 2,
         "changed": 0,
         "level": "minor",

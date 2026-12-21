@@ -4,6 +4,82 @@
       "claims": {
         "added": 0,
         "changed": 0,
+        "level": "breaking",
+        "removed": 2
+      },
+      "date": "2026-12-21",
+      "pages": {
+        "added": [
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/claude-enterprise/limits"
+        ],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+          "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tool-errors",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools-with-other-features",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-async-tool-calls",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching",
+          "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use",
+          "https://platform.claude.com/docs/en/api/errors",
+          "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+          "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
+          "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+          "https://platform.claude.com/docs/en/build-with-claude/effort",
+          "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
+          "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+          "https://platform.claude.com/docs/en/build-with-claude/message-threads",
+          "https://platform.claude.com/docs/en/build-with-claude/mid-conversation-system-messages",
+          "https://platform.claude.com/docs/en/build-with-claude/overview",
+          "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
+          "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
+          "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+          "https://platform.claude.com/docs/en/build-with-claude/streaming",
+          "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting",
+          "https://platform.claude.com/docs/en/build-with-claude/task-budgets",
+          "https://platform.claude.com/docs/en/build-with-claude/thinking",
+          "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+          "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+          "https://platform.claude.com/docs/en/managed-agents/limited-sandbox-api-calls/troubleshooting",
+          "https://platform.claude.com/docs/en/managed-agents/migration",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/configuration-reference",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider",
+          "https://platform.claude.com/docs/en/managed-agents/self-hosted/inference-provider/feature-support",
+          "https://platform.claude.com/docs/en/models/fable-5-2/migration-guide",
+          "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+          "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
+          "https://platform.claude.com/docs/en/models/haiku-5-5/migration-guide",
+          "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+          "https://platform.claude.com/docs/en/models/haiku-5-5/whats-new-haiku-5-5",
+          "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide",
+          "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+          "https://platform.claude.com/docs/en/models/opus-5-5/whats-new-opus-5-5"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 56,
+          "removed": 1,
+          "total": 299
+        },
+        "removed": [
+          "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals"
+        ]
+      },
+      "version": "2026.12.21"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
         "level": "none",
         "removed": 0
       },
