@@ -3,6 +3,64 @@
     {
       "claims": {
         "added": 0,
+        "changed": 1,
+        "level": "breaking",
+        "removed": 0
+      },
+      "date": "2026-12-22",
+      "pages": {
+        "added": [
+          "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+          "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+          "https://blog.github.com/changelog/?label=community-engagement",
+          "https://blog.github.com/changelog/?label=projects-and-issues"
+        ],
+        "changed": [
+          "https://blog.github.com/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+          "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+          "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+          "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+          "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+          "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+          "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+          "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+          "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "https://blog.github.com/changelog/?label=account-management",
+          "https://blog.github.com/changelog/?label=actions",
+          "https://blog.github.com/changelog/?label=application-security",
+          "https://blog.github.com/changelog/?label=client-apps",
+          "https://blog.github.com/changelog/?label=collaboration-tools",
+          "https://blog.github.com/changelog/?label=copilot",
+          "https://blog.github.com/changelog/?label=ecosystem-and-accessibility",
+          "https://blog.github.com/changelog/?label=enterprise",
+          "https://blog.github.com/changelog/?label=enterprise-management-tools",
+          "https://blog.github.com/changelog/?label=platform-governance",
+          "https://github.blog/changelog/"
+        ],
+        "counts": {
+          "added": 5,
+          "changed": 24,
+          "removed": 5,
+          "total": 44
+        },
+        "removed": [
+          "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+          "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+          "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+          "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+          "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+        ]
+      },
+      "version": "2026.12.22"
+    },
+    {
+      "claims": {
+        "added": 0,
         "changed": 0,
         "level": "none",
         "removed": 0

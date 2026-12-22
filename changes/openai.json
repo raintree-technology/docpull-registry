@@ -2,6 +2,57 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "breaking",
+        "removed": 1
+      },
+      "date": "2026-12-22",
+      "pages": {
+        "added": [
+          "https://developers.openai.com/api/docs/guides/promptfoo-enterprise",
+          "https://developers.openai.com/api/docs/guides/promptfoo-evals",
+          "https://developers.openai.com/api/docs/guides/promptfoo-red-teaming",
+          "https://developers.openai.com/api/docs/guides/promptfoo-reports",
+          "https://developers.openai.com/api/docs/guides/promptfoo-targets"
+        ],
+        "changed": [
+          "https://developers.openai.com/api/docs/assistants/migration",
+          "https://developers.openai.com/api/docs/changelog",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+          "https://developers.openai.com/api/docs/guides/batch",
+          "https://developers.openai.com/api/docs/guides/daybreak",
+          "https://developers.openai.com/api/docs/guides/private-safety-processing",
+          "https://developers.openai.com/api/docs/guides/promptfoo-codex",
+          "https://developers.openai.com/api/docs/guides/rate-limits",
+          "https://developers.openai.com/api/docs/guides/red-teaming",
+          "https://developers.openai.com/api/docs/guides/safety-checks/cybersecurity",
+          "https://developers.openai.com/api/docs/models",
+          "https://developers.openai.com/api/docs/pricing",
+          "https://developers.openai.com/blog",
+          "https://developers.openai.com/commerce/specs/file-upload/products",
+          "https://developers.openai.com/cookbook",
+          "https://developers.openai.com/training",
+          "https://platform.openai.com/docs"
+        ],
+        "counts": {
+          "added": 5,
+          "changed": 17,
+          "removed": 5,
+          "total": 296
+        },
+        "removed": [
+          "https://developers.openai.com/ads/api-overview",
+          "https://developers.openai.com/ads/api-partner-setup",
+          "https://developers.openai.com/ads/bidding-and-budgets",
+          "https://developers.openai.com/ads/campaign-management",
+          "https://developers.openai.com/ads/supported-events"
+        ]
+      },
+      "version": "2026.12.22"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "breaking",

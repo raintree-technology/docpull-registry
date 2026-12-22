@@ -7,6 +7,31 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-22",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/en/copilot/concepts/billing/individual-plans",
+          "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+          "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.22"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-19",
       "pages": {
         "added": [

@@ -7,6 +7,39 @@
         "level": "minor",
         "removed": 0
       },
+      "date": "2026-12-22",
+      "pages": {
+        "added": [
+          "https://docs.docker.com/sandboxes-api/sdk/",
+          "https://docs.docker.com/sandboxes-api/sdk/environments/",
+          "https://docs.docker.com/sandboxes-api/sdk/get-started/",
+          "https://docs.docker.com/sandboxes-api/sdk/lifecycle/"
+        ],
+        "changed": [
+          "https://docs.docker.com/sandboxes-api/"
+        ],
+        "counts": {
+          "added": 4,
+          "changed": 1,
+          "removed": 4,
+          "total": 300
+        },
+        "removed": [
+          "https://docs.docker.com/sandboxes-api/go-sdk/",
+          "https://docs.docker.com/sandboxes-api/go-sdk/environments/",
+          "https://docs.docker.com/sandboxes-api/go-sdk/get-started/",
+          "https://docs.docker.com/sandboxes-api/go-sdk/lifecycle/"
+        ]
+      },
+      "version": "2026.12.22"
+    },
+    {
+      "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
       "date": "2026-12-19",
       "pages": {
         "added": [

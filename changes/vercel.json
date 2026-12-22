@@ -2,6 +2,91 @@
   "entries": [
     {
       "claims": {
+        "added": 41,
+        "changed": 4,
+        "level": "breaking",
+        "removed": 13
+      },
+      "date": "2026-12-22",
+      "pages": {
+        "added": [
+          "https://vercel.com/changelog/chat-sdk-opentelemetry",
+          "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+          "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+          "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+          "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+          "https://vercel.com/docs/ai-gateway/modalities",
+          "https://vercel.com/docs/sitemap.md"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/ai-gateway/models.md",
+          "https://vercel.com/ai-sdk",
+          "https://vercel.com/careers",
+          "https://vercel.com/changelog",
+          "https://vercel.com/changelog.md",
+          "https://vercel.com/changelog/sitemap.md",
+          "https://vercel.com/customers",
+          "https://vercel.com/docs/accounts/access-tokens.md",
+          "https://vercel.com/docs/ai-gateway",
+          "https://vercel.com/docs/ai-gateway.md",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/provider-headquarters",
+          "https://vercel.com/docs/ci",
+          "https://vercel.com/docs/ci.md",
+          "https://vercel.com/docs/cli",
+          "https://vercel.com/docs/cli/docs",
+          "https://vercel.com/docs/cli/kb",
+          "https://vercel.com/docs/cli/tokens.md",
+          "https://vercel.com/docs/container-registry",
+          "https://vercel.com/docs/container-registry.md",
+          "https://vercel.com/docs/getting-started-with-vercel.md?from=llms-txt",
+          "https://vercel.com/docs/graph.json",
+          "https://vercel.com/docs/microfrontends",
+          "https://vercel.com/docs/microfrontends.md",
+          "https://vercel.com/docs/migrate",
+          "https://vercel.com/docs/observability",
+          "https://vercel.com/docs/observability.md",
+          "https://vercel.com/docs/observability/mcp",
+          "https://vercel.com/docs/pricing",
+          "https://vercel.com/docs/production-checklist",
+          "https://vercel.com/docs/rest-api",
+          "https://vercel.com/docs/rest-api.md",
+          "https://vercel.com/docs/rest-api/sdk",
+          "https://vercel.com/docs/spend-management",
+          "https://vercel.com/eve",
+          "https://vercel.com/for/design-engineering",
+          "https://vercel.com/for/platforms.md",
+          "https://vercel.com/i",
+          "https://vercel.com/kb/sitemap.md",
+          "https://vercel.com/openapi.json",
+          "https://vercel.com/oss.md",
+          "https://vercel.com/partners/aws",
+          "https://vercel.com/products/previews",
+          "https://vercel.com/sandbox",
+          "https://vercel.com/signup",
+          "https://vercel.com/startups"
+        ],
+        "counts": {
+          "added": 8,
+          "changed": 46,
+          "removed": 7,
+          "total": 286
+        },
+        "removed": [
+          "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+          "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "https://vercel.com/docs/incremental-migration"
+        ]
+      },
+      "version": "2026.12.22"
+    },
+    {
+      "claims": {
         "added": 29,
         "changed": 2,
         "level": "breaking",

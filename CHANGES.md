@@ -1,9 +1,28 @@
 # What changed in the last 7 days
 
-Updated 2026-12-21.
+Updated 2026-12-22.
 
 | Date | Pack | Version | Pages changed | Added | Removed | Claims |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | `vercel` | 2026.12.22 | 46 | 8 | 7 | breaking (4 changed, 41 new, 13 gone) |
+| 2026-12-22 | `terraform` | 2026.12.22 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `tailwindcss` | 2026.12.22 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `supabase` | 2026.12.22 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `stripe-pricing` | 2026.12.22 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `stripe` | 2026.12.22 | 11 | 1 | 1 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `python` | 2026.12.22 | 11 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `postgres` | 2026.12.22 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `openai` | 2026.12.22 | 17 | 5 | 5 | breaking (0 changed, 1 new, 1 gone) |
+| 2026-12-22 | `nextjs` | 2026.12.22 | 2 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `mcp` | 2026.12.22 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `kubernetes` | 2026.12.22 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `github-changelog` | 2026.12.22 | 24 | 5 | 5 | breaking (1 changed, 0 new, 0 gone) |
+| 2026-12-22 | `github-actions` | 2026.12.22 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `docker` | 2026.12.22 | 1 | 4 | 4 | minor (0 changed, 1 new, 0 gone) |
+| 2026-12-22 | `cloudflare-workers` | 2026.12.22 | 26 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `bun` | 2026.12.22 | 3 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `anthropic-pricing` | 2026.12.22 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
+| 2026-12-22 | `anthropic` | 2026.12.22 | 157 | 11 | 11 | breaking (0 changed, 3 new, 1 gone) |
 | 2026-12-21 | `vercel` | 2026.12.21 | 192 | 16 | 15 | breaking (2 changed, 29 new, 21 gone) |
 | 2026-12-21 | `tailwindcss` | 2026.12.21 | 1 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
 | 2026-12-21 | `supabase` | 2026.12.21 | 259 | 0 | 0 | none (0 changed, 0 new, 0 gone) |
