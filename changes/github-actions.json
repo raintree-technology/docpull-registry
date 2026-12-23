@@ -7,6 +7,31 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-23",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.github.com/api/pagelist/en/free-pro-team@latest",
+          "https://docs.github.com/en/account-and-profile",
+          "https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 289
+        },
+        "removed": []
+      },
+      "version": "2026.12.23"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-22",
       "pages": {
         "added": [],

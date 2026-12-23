@@ -2,6 +2,88 @@
   "entries": [
     {
       "claims": {
+        "added": 20,
+        "changed": 4,
+        "level": "breaking",
+        "removed": 13
+      },
+      "date": "2026-12-23",
+      "pages": {
+        "added": [
+          "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+          "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+          "https://vercel.com/global-config"
+        ],
+        "changed": [
+          "https://vercel.com/ai-gateway",
+          "https://vercel.com/ai-gateway/models.md",
+          "https://vercel.com/changelog",
+          "https://vercel.com/changelog.md",
+          "https://vercel.com/changelog/sitemap.md",
+          "https://vercel.com/customers",
+          "https://vercel.com/docs/agent",
+          "https://vercel.com/docs/agent-checklist",
+          "https://vercel.com/docs/agent-harnesses",
+          "https://vercel.com/docs/agent-resources",
+          "https://vercel.com/docs/agent-runs",
+          "https://vercel.com/docs/ai-gateway",
+          "https://vercel.com/docs/ai-gateway.md",
+          "https://vercel.com/docs/ai-gateway/getting-started",
+          "https://vercel.com/docs/ai-gateway/getting-started/decision",
+          "https://vercel.com/docs/ai-gateway/getting-started/extraction",
+          "https://vercel.com/docs/ai-gateway/getting-started/image",
+          "https://vercel.com/docs/ai-gateway/getting-started/realtime",
+          "https://vercel.com/docs/ai-gateway/getting-started/speech",
+          "https://vercel.com/docs/ai-gateway/getting-started/text",
+          "https://vercel.com/docs/ai-gateway/getting-started/video",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/budgets",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/custom-reporting",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/logs",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/observability",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/trace-drains",
+          "https://vercel.com/docs/ai-gateway/observability-and-spend/usage",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk-python",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/anthropic-messages-api",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/cohere-rerank",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/go",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-chat-completions",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/openai-decisions",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/openresponses",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/python",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/responses",
+          "https://vercel.com/docs/ai-gateway/sdks-and-apis/typesafe",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/audited-zdr",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/disallow-prompt-training",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/model-allowlist",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/private-inference",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/provider-allowlist",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/provider-headquarters",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/regional-hosting",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/regional-inference",
+          "https://vercel.com/docs/ai-gateway/security-and-compliance/safety-identifiers"
+        ],
+        "counts": {
+          "added": 4,
+          "changed": 147,
+          "removed": 4,
+          "total": 286
+        },
+        "removed": [
+          "https://vercel.com/changelog/chat-sdk-opentelemetry",
+          "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+          "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+          "https://vercel.com/docs/ai-gateway/modalities"
+        ]
+      },
+      "version": "2026.12.23"
+    },
+    {
+      "claims": {
         "added": 41,
         "changed": 4,
         "level": "breaking",

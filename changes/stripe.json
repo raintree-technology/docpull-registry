@@ -7,6 +7,38 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-23",
+      "pages": {
+        "added": [
+          "https://docs.stripe.com/billing/subscriptions/manage-subscriptions-requiring-attention"
+        ],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital/embedded-component-integration"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 6,
+          "removed": 1,
+          "total": 296
+        },
+        "removed": [
+          "https://docs.stripe.com/billing/taxes/migration"
+        ]
+      },
+      "version": "2026.12.23"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-22",
       "pages": {
         "added": [

@@ -2,6 +2,33 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-23",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://nextjs.org/",
+          "https://nextjs.org/blog/security",
+          "https://nextjs.org/docs/messages/blocking-prerender-dynamic",
+          "https://nextjs.org/evals",
+          "https://nextjs.org/showcase"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 257
+        },
+        "removed": []
+      },
+      "version": "2026.12.23"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

@@ -2,6 +2,32 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-23",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.docker.com/sandboxes-cli/cloud/usage/",
+          "https://docs.docker.com/sandboxes-cli/configuration/credentials/",
+          "https://docs.docker.com/sandboxes-cli/configuration/credentials/secret-sources/",
+          "https://docs.docker.com/sandboxes-cli/workflows/git/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 300
+        },
+        "removed": []
+      },
+      "version": "2026.12.23"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",
