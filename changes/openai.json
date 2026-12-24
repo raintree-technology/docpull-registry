@@ -2,6 +2,34 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-24",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/data-residency",
+          "https://developers.openai.com/api/docs/guides/embeddings",
+          "https://developers.openai.com/api/docs/guides/error-codes",
+          "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "https://developers.openai.com/api/docs/guides/your-data",
+          "https://developers.openai.com/cookbook"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 6,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.24"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",

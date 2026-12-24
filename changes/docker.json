@@ -7,6 +7,43 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-24",
+      "pages": {
+        "added": [
+          "https://docs.docker.com/sandboxes-cli/agents/antigravity/"
+        ],
+        "changed": [
+          "https://docs.docker.com/docker-hub/image-library/search/",
+          "https://docs.docker.com/sandboxes-cli/configuration/environment-files/",
+          "https://docs.docker.com/sandboxes-cli/configuration/settings/",
+          "https://docs.docker.com/sandboxes-web/kits/",
+          "https://docs.docker.com/sandboxes/credentials/injection/",
+          "https://docs.docker.com/sandboxes/kits/author/",
+          "https://docs.docker.com/sandboxes/kits/author/base-images/",
+          "https://docs.docker.com/sandboxes/kits/author/build-an-agent/",
+          "https://docs.docker.com/sandboxes/kits/author/kit-sets/",
+          "https://docs.docker.com/sandboxes/kits/author/tool-mixins/",
+          "https://docs.docker.com/sandboxes/models/"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 11,
+          "removed": 1,
+          "total": 300
+        },
+        "removed": [
+          "https://docs.docker.com/dhi/tools/"
+        ]
+      },
+      "version": "2026.12.24"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-23",
       "pages": {
         "added": [],

@@ -7,6 +7,48 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-24",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.stripe.com",
+          "https://docs.stripe.com/ach-deprecated",
+          "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "https://docs.stripe.com/atlas/accept-payments",
+          "https://docs.stripe.com/atlas/signup",
+          "https://docs.stripe.com/atlas/stripe-treasury-offer",
+          "https://docs.stripe.com/billing/subscriptions/consolidate-subscription-invoices",
+          "https://docs.stripe.com/billing/subscriptions/sales-led-billing",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy",
+          "https://docs.stripe.com/billing/subscriptions/usage-based-legacy/recording-usage",
+          "https://docs.stripe.com/capital",
+          "https://docs.stripe.com/capital/marketing",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing-application",
+          "https://docs.stripe.com/connect/supported-embedded-components/capital-financing-promotion",
+          "https://docs.stripe.com/issuing/integration-guides/embedded-finance",
+          "https://docs.stripe.com/keys",
+          "https://docs.stripe.com/keys/permissions-reference",
+          "https://docs.stripe.com/keys/restricted-api-keys"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 20,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.24"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-23",
       "pages": {
         "added": [

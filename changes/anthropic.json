@@ -2,6 +2,33 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-24",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/api/beta/agents/create",
+          "https://platform.claude.com/docs/en/api/beta/organization",
+          "https://platform.claude.com/docs/en/api/beta/sessions/create",
+          "https://platform.claude.com/docs/en/api/messages/create"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.24"
+    },
+    {
+      "claims": {
         "added": 3,
         "changed": 0,
         "level": "breaking",

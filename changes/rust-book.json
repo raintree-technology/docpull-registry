@@ -1,0 +1,91 @@
+{
+  "entries": [
+    {
+      "claims": {
+        "added": 4,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-24",
+      "pages": {
+        "added": [
+          "https://doc.rust-lang.org/src/alloc/byte_str.rs.html",
+          "https://doc.rust-lang.org/src/alloc/rcs/arc.rs.html",
+          "https://doc.rust-lang.org/src/alloc/rcs/rc.rs.html",
+          "https://doc.rust-lang.org/std/byte_str/struct.ByteStr.html",
+          "https://doc.rust-lang.org/std/byte_str/struct.ByteString.html",
+          "https://doc.rust-lang.org/std/marker/trait.Forget.html"
+        ],
+        "changed": [
+          "https://doc.rust-lang.org/cargo/CHANGELOG.html",
+          "https://doc.rust-lang.org/cargo/appendix/git-authentication.html",
+          "https://doc.rust-lang.org/cargo/faq.html",
+          "https://doc.rust-lang.org/cargo/print.html",
+          "https://doc.rust-lang.org/cargo/reference/profiles.html",
+          "https://doc.rust-lang.org/reference/behavior-considered-undefined.html",
+          "https://doc.rust-lang.org/reference/const_eval.html",
+          "https://doc.rust-lang.org/reference/items/external-blocks.html",
+          "https://doc.rust-lang.org/reference/items/unions.html",
+          "https://doc.rust-lang.org/reference/macros-by-example.html",
+          "https://doc.rust-lang.org/src/alloc/borrow.rs.html",
+          "https://doc.rust-lang.org/src/alloc/boxed/convert.rs.html",
+          "https://doc.rust-lang.org/src/alloc/boxed/iter.rs.html",
+          "https://doc.rust-lang.org/src/alloc/ffi/c_str.rs.html",
+          "https://doc.rust-lang.org/src/alloc/io/read.rs.html",
+          "https://doc.rust-lang.org/src/alloc/str.rs.html",
+          "https://doc.rust-lang.org/src/alloc/string.rs.html",
+          "https://doc.rust-lang.org/src/core/any.rs.html",
+          "https://doc.rust-lang.org/src/core/borrow.rs.html",
+          "https://doc.rust-lang.org/src/core/cell.rs.html",
+          "https://doc.rust-lang.org/src/core/clone.rs.html",
+          "https://doc.rust-lang.org/src/core/cmp.rs.html",
+          "https://doc.rust-lang.org/src/core/convert/mod.rs.html",
+          "https://doc.rust-lang.org/src/core/fmt/mod.rs.html",
+          "https://doc.rust-lang.org/src/core/hash/mod.rs.html",
+          "https://doc.rust-lang.org/src/core/iter/traits/accum.rs.html",
+          "https://doc.rust-lang.org/src/core/iter/traits/collect.rs.html",
+          "https://doc.rust-lang.org/src/core/ops/deref.rs.html",
+          "https://doc.rust-lang.org/src/core/result.rs.html",
+          "https://doc.rust-lang.org/src/core/str/mod.rs.html",
+          "https://doc.rust-lang.org/src/core/task/poll.rs.html",
+          "https://doc.rust-lang.org/src/std/ffi/os_str.rs.html",
+          "https://doc.rust-lang.org/src/std/io/stdio.rs.html",
+          "https://doc.rust-lang.org/src/std/net/socket_addr.rs.html",
+          "https://doc.rust-lang.org/src/std/os/fd/owned.rs.html",
+          "https://doc.rust-lang.org/src/std/os/fd/raw.rs.html",
+          "https://doc.rust-lang.org/src/std/os/unix/io/mod.rs.html",
+          "https://doc.rust-lang.org/src/std/os/windows/io/handle.rs.html",
+          "https://doc.rust-lang.org/src/std/os/windows/io/mod.rs.html",
+          "https://doc.rust-lang.org/src/std/os/windows/io/raw.rs.html",
+          "https://doc.rust-lang.org/src/std/path.rs.html",
+          "https://doc.rust-lang.org/src/std/prelude/mod.rs.html",
+          "https://doc.rust-lang.org/src/std/process.rs.html",
+          "https://doc.rust-lang.org/stable/book/",
+          "https://doc.rust-lang.org/stable/book/print.html",
+          "https://doc.rust-lang.org/std/alloc/trait.Allocator.html",
+          "https://doc.rust-lang.org/std/any/struct.TypeId.html",
+          "https://doc.rust-lang.org/std/any/trait.Any.html",
+          "https://doc.rust-lang.org/std/ascii/enum.Char.html",
+          "https://doc.rust-lang.org/std/borrow/enum.Cow.html"
+        ],
+        "counts": {
+          "added": 6,
+          "changed": 234,
+          "removed": 6,
+          "total": 292
+        },
+        "removed": [
+          "https://doc.rust-lang.org/cargo/commands/cargo-logout.html",
+          "https://doc.rust-lang.org/src/alloc/bstr.rs.html",
+          "https://doc.rust-lang.org/src/alloc/rc.rs.html",
+          "https://doc.rust-lang.org/src/alloc/sync.rs.html",
+          "https://doc.rust-lang.org/std/bstr/struct.ByteStr.html",
+          "https://doc.rust-lang.org/std/bstr/struct.ByteString.html"
+        ]
+      },
+      "version": "2026.12.24"
+    }
+  ],
+  "name": "rust-book"
+}
