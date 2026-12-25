@@ -2,6 +2,34 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-25",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+          "https://developers.openai.com/api/docs/guides/function-calling",
+          "https://developers.openai.com/api/docs/guides/reasoning",
+          "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
+          "https://developers.openai.com/api/docs/guides/structured-outputs",
+          "https://developers.openai.com/api/docs/guides/voice-prompting"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 6,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.25"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",

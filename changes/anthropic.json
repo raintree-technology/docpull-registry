@@ -7,6 +7,30 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-25",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.anthropic.com",
+          "https://platform.claude.com/docs/en/api/compliance"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.25"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-24",
       "pages": {
         "added": [],

@@ -2,6 +2,35 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-25",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/blog/page/2",
+          "https://vercel.com/blog/page/3",
+          "https://vercel.com/changelog/page/178",
+          "https://vercel.com/changelog/page/186",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 7,
+          "removed": 0,
+          "total": 277
+        },
+        "removed": []
+      },
+      "version": "2026.12.25"
+    },
+    {
+      "claims": {
         "added": 58,
         "changed": 0,
         "level": "breaking",

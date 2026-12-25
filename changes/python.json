@@ -7,6 +7,43 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-25",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://docs.python.org/3.14/download.html",
+          "https://docs.python.org/3.15/archives/",
+          "https://docs.python.org/3.15/download.html",
+          "https://docs.python.org/3.16/download.html",
+          "https://docs.python.org/3/genindex-B.html",
+          "https://docs.python.org/3/genindex-C.html",
+          "https://docs.python.org/3/genindex-E.html",
+          "https://docs.python.org/3/genindex-H.html",
+          "https://docs.python.org/3/genindex-I.html",
+          "https://docs.python.org/3/genindex-P.html",
+          "https://docs.python.org/3/genindex-R.html",
+          "https://docs.python.org/3/genindex-S.html",
+          "https://docs.python.org/3/genindex-T.html",
+          "https://docs.python.org/3/genindex-U.html",
+          "https://docs.python.org/3/genindex-all.html"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 15,
+          "removed": 0,
+          "total": 229
+        },
+        "removed": []
+      },
+      "version": "2026.12.25"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-24",
       "pages": {
         "added": [],

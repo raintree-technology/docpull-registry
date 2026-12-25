@@ -2,6 +2,30 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-25",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://fastapi.tiangolo.com/reference/apirouter/",
+          "https://fastapi.tiangolo.com/release-notes/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 158
+        },
+        "removed": []
+      },
+      "version": "2026.12.25"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",
