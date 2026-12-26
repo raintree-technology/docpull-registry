@@ -2,6 +2,29 @@
   "entries": [
     {
       "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
+      "date": "2026-12-26",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/changelog"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.26"
+    },
+    {
+      "claims": {
         "added": 1,
         "changed": 0,
         "level": "minor",

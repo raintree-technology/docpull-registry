@@ -2,6 +2,51 @@
   "entries": [
     {
       "claims": {
+        "added": 1,
+        "changed": 0,
+        "level": "minor",
+        "removed": 0
+      },
+      "date": "2026-12-26",
+      "pages": {
+        "added": [
+          "https://modelcontextprotocol.io/community/ai-policy"
+        ],
+        "changed": [
+          "https://modelcontextprotocol.io/community/charter-template",
+          "https://modelcontextprotocol.io/community/contributing",
+          "https://modelcontextprotocol.io/community/policies",
+          "https://modelcontextprotocol.io/community/working-groups/governance",
+          "https://modelcontextprotocol.io/community/working-groups/overview",
+          "https://modelcontextprotocol.io/community/working-groups/transports",
+          "https://modelcontextprotocol.io/development/roadmap",
+          "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client",
+          "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server",
+          "https://modelcontextprotocol.io/docs/2026-07-28/learn/client-concepts",
+          "https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/debugging",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tools/inspector/recipes",
+          "https://modelcontextprotocol.io/extensions/apps/build",
+          "https://modelcontextprotocol.io/extensions/apps/overview",
+          "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization",
+          "https://modelcontextprotocol.io/extensions/auth/oauth-client-credentials",
+          "https://modelcontextprotocol.io/extensions/client-matrix",
+          "https://modelcontextprotocol.io/seps/991-enable-url-based-client-registration-using-oauth-c"
+        ],
+        "counts": {
+          "added": 1,
+          "changed": 19,
+          "removed": 1,
+          "total": 215
+        },
+        "removed": [
+          "https://modelcontextprotocol.io/specification/2025-11-25/server/prompts"
+        ]
+      },
+      "version": "2026.12.26"
+    },
+    {
+      "claims": {
         "added": 0,
         "changed": 0,
         "level": "none",
