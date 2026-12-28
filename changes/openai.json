@@ -7,6 +7,31 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-28",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle",
+          "https://developers.openai.com/api/docs/guides/agents-api/overview",
+          "https://developers.openai.com/cookbook"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.28"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-26",
       "pages": {
         "added": [],

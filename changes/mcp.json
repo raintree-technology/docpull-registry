@@ -7,6 +7,31 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-28",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client",
+          "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/authorization",
+          "https://modelcontextprotocol.io/extensions/client-matrix"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 215
+        },
+        "removed": []
+      },
+      "version": "2026.12.28"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-27",
       "pages": {
         "added": [],

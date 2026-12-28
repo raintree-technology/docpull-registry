@@ -7,6 +7,33 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-28",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://kubernetes.io/docs/reference/access-authn-authz/authentication/",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates-removed/",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/",
+          "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+          "https://kubernetes.io/releases/1.35/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 299
+        },
+        "removed": []
+      },
+      "version": "2026.12.28"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-27",
       "pages": {
         "added": [],

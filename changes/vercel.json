@@ -7,6 +7,33 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-28",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/docs/rest-api/sdk/authentication/get-auth-token-metadata",
+          "https://vercel.com/docs/saml",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "removed": 0,
+          "total": 277
+        },
+        "removed": []
+      },
+      "version": "2026.12.28"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-27",
       "pages": {
         "added": [],
