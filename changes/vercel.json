@@ -7,6 +7,31 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-29",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 3,
+          "removed": 0,
+          "total": 277
+        },
+        "removed": []
+      },
+      "version": "2026.12.29"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-28",
       "pages": {
         "added": [],

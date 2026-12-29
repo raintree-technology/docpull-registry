@@ -7,6 +7,32 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-29",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://bun.sh/docs/runtime/networking/fetch",
+          "https://bun.sh/docs/runtime/s3",
+          "https://bun.sh/docs/runtime/sql",
+          "https://bun.sh/rss.xml"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 4,
+          "removed": 0,
+          "total": 271
+        },
+        "removed": []
+      },
+      "version": "2026.12.29"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-23",
       "pages": {
         "added": [],
