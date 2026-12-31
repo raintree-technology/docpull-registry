@@ -7,6 +7,62 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2026-12-31",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/files",
+          "https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle",
+          "https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
+          "https://developers.openai.com/api/docs/guides/agents-api/observability",
+          "https://developers.openai.com/api/docs/guides/agents-api/overview",
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis",
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+          "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review",
+          "https://developers.openai.com/api/docs/guides/agents-api/quickstart",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/automations",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/memory-and-history",
+          "https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/functions",
+          "https://developers.openai.com/api/docs/guides/agents-api/tools/plugins",
+          "https://developers.openai.com/api/docs/guides/background",
+          "https://developers.openai.com/api/docs/guides/code-generation",
+          "https://developers.openai.com/api/docs/guides/compaction",
+          "https://developers.openai.com/api/docs/guides/decisions",
+          "https://developers.openai.com/api/docs/guides/image-generation",
+          "https://developers.openai.com/api/docs/guides/model-selection",
+          "https://developers.openai.com/api/docs/guides/reasoning",
+          "https://developers.openai.com/api/docs/guides/responses-multi-agent",
+          "https://developers.openai.com/api/docs/guides/structured-outputs",
+          "https://developers.openai.com/api/docs/guides/text",
+          "https://developers.openai.com/api/docs/guides/token-counting",
+          "https://developers.openai.com/api/docs/guides/tools-tool-search",
+          "https://developers.openai.com/api/docs/guides/voice-prompting",
+          "https://developers.openai.com/api/docs/libraries",
+          "https://developers.openai.com/api/docs/quickstart",
+          "https://developers.openai.com/blog",
+          "https://developers.openai.com/cookbook",
+          "https://developers.openai.com/training"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 34,
+          "removed": 0,
+          "total": 296
+        },
+        "removed": []
+      },
+      "version": "2026.12.31"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-30",
       "pages": {
         "added": [],

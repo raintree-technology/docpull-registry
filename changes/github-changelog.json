@@ -7,6 +7,29 @@
         "level": "breaking",
         "removed": 0
       },
+      "date": "2026-12-31",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://blog.github.com/"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "removed": 0,
+          "total": 44
+        },
+        "removed": []
+      },
+      "version": "2026.12.31"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 1,
+        "level": "breaking",
+        "removed": 0
+      },
       "date": "2026-12-30",
       "pages": {
         "added": [],
