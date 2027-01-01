@@ -7,6 +7,29 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2027-01-01",
+      "pages": {
+        "added": [],
+        "changed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "removed": 1,
+          "total": 299
+        },
+        "removed": [
+          "https://docs.docker.com/accounts/company/"
+        ]
+      },
+      "version": "2027.1.1"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-24",
       "pages": {
         "added": [

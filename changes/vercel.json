@@ -7,6 +7,36 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2027-01-01",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-heroku-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-railway-to-vercel",
+          "https://vercel.com/kb/guide/migrate-a-python-api-from-render-to-vercel",
+          "https://vercel.com/marketplace/clerk",
+          "https://vercel.com/marketplace/statsig",
+          "https://vercel.com/oss",
+          "https://vercel.com/ship/ai",
+          "https://vercel.com/shipped"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 8,
+          "removed": 0,
+          "total": 277
+        },
+        "removed": []
+      },
+      "version": "2027.1.1"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-31",
       "pages": {
         "added": [],

@@ -7,6 +7,30 @@
         "level": "none",
         "removed": 0
       },
+      "date": "2027-01-01",
+      "pages": {
+        "added": [],
+        "changed": [
+          "https://tailwindcss.com/",
+          "https://tailwindcss.com/partners"
+        ],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "removed": 0,
+          "total": 297
+        },
+        "removed": []
+      },
+      "version": "2027.1.1"
+    },
+    {
+      "claims": {
+        "added": 0,
+        "changed": 0,
+        "level": "none",
+        "removed": 0
+      },
       "date": "2026-12-31",
       "pages": {
         "added": [],

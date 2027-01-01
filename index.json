@@ -2,7 +2,7 @@
   "packs": {
     "anthropic": {
       "description": "Claude API and Claude Code documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 280,
@@ -177,6 +177,12 @@
           "pages": 285,
           "path": "packs/anthropic/2026.12.9.json",
           "sha256": "d854d15c2e5c155bfb3f65087f83f1f79a775a90eb1d047d3b4d8b3fc33f5d7a"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/anthropic/2027.1.1.claims.json",
+          "pages": 299,
+          "path": "packs/anthropic/2027.1.1.json",
+          "sha256": "f5940b07c6bba758d0efeee739f18d841a68c740762b04707d91e557947ec464"
         }
       }
     },
@@ -573,7 +579,7 @@
     },
     "docker": {
       "description": "Docker documentation",
-      "latest": "2026.12.24",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 299,
@@ -671,12 +677,18 @@
           "pages": 299,
           "path": "packs/docker/2026.12.9.json",
           "sha256": "409aff76b34cb83c6f9190c9c33472845cfe8d4313dcf2f8464907e8832279fa"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/docker/2027.1.1.claims.json",
+          "pages": 299,
+          "path": "packs/docker/2027.1.1.json",
+          "sha256": "cd76e5707a3949b4e85c32002ab3e8f000e87837a5f424bd15071671d9bf989b"
         }
       }
     },
     "fastapi": {
       "description": "FastAPI documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 154,
@@ -786,12 +798,18 @@
           "pages": 158,
           "path": "packs/fastapi/2026.12.9.json",
           "sha256": "b1ce84fb6828167fd960c37b3feb85259eb16988031d7f6085688036d559c550"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/fastapi/2027.1.1.claims.json",
+          "pages": 159,
+          "path": "packs/fastapi/2027.1.1.json",
+          "sha256": "8ab905fd07d56f6d9f40de5e2be770beea5c73a4e2624bce6c872e9b4af9492f"
         }
       }
     },
     "github-actions": {
       "description": "GitHub Actions documentation",
-      "latest": "2026.12.24",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 289,
@@ -901,6 +919,12 @@
           "pages": 289,
           "path": "packs/github-actions/2026.12.9.json",
           "sha256": "2b5f2d58bd1e2c6bd55fb47ef4f4f73914aa2cb25c916fa94c70f00299609c68"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/github-actions/2027.1.1.claims.json",
+          "pages": 289,
+          "path": "packs/github-actions/2027.1.1.json",
+          "sha256": "7f54bc95ca2bccdb34eb42d96b0cd65b69c5f552cfd16aad3cd39920f11b6884"
         }
       }
     },
@@ -1057,7 +1081,7 @@
     },
     "kubernetes": {
       "description": "Kubernetes concepts, tasks, and reference",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 299,
@@ -1238,6 +1262,12 @@
           "pages": 299,
           "path": "packs/kubernetes/2026.12.9.json",
           "sha256": "a47a89317a19f94875efe5d17a3bfb5d37c51eb7e65943408045308066d78a4c"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/kubernetes/2027.1.1.claims.json",
+          "pages": 299,
+          "path": "packs/kubernetes/2027.1.1.json",
+          "sha256": "e77a56a7abad2c3bf714f1ae057bd528b65ae9ad77713fd4301906875e15fa89"
         }
       }
     },
@@ -1329,7 +1359,7 @@
     },
     "nextjs": {
       "description": "Next.js framework documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 296,
@@ -1505,12 +1535,18 @@
           "pages": 296,
           "path": "packs/nextjs/2026.12.9.json",
           "sha256": "c352b7b79f3001efc2b5a457a98b148077ea329ac34cce8f6746de11edb47f8c"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/nextjs/2027.1.1.claims.json",
+          "pages": 296,
+          "path": "packs/nextjs/2027.1.1.json",
+          "sha256": "8eff25adc582a849ece4efc061eb1235d3cd5436c7d9592b22ba4a26b474aecc"
         }
       }
     },
     "openai": {
       "description": "OpenAI API guides and reference",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 295,
@@ -1685,12 +1721,18 @@
           "pages": 295,
           "path": "packs/openai/2026.12.9.json",
           "sha256": "8f714623ec7d003fd89df4bfe5bb246dee99fe4ecf007739781ce104ed2b1a5d"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/openai/2027.1.1.claims.json",
+          "pages": 296,
+          "path": "packs/openai/2027.1.1.json",
+          "sha256": "73be0ca77f8133a30636cde9eee6edd97e8ff56b08bc962ed984b431120d75de"
         }
       }
     },
     "postgres": {
       "description": "Current PostgreSQL documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 296,
@@ -1871,12 +1913,18 @@
           "pages": 296,
           "path": "packs/postgres/2026.12.9.json",
           "sha256": "e7ed5a32581ff2a81684c294db719505251610d9cba256d977ffe5634dd41eb9"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/postgres/2027.1.1.claims.json",
+          "pages": 296,
+          "path": "packs/postgres/2027.1.1.json",
+          "sha256": "b587ad572263f08ac3dde801a4fff8a9305822460905d3126642c72531d5f021"
         }
       }
     },
     "python": {
       "description": "Python 3 standard library and language reference",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30-2": {
           "pages": 225,
@@ -2037,6 +2085,12 @@
           "pages": 228,
           "path": "packs/python/2026.12.9.json",
           "sha256": "14d9bc0095cbd45eabb87ecea68b000b6b5cc025669dd65f70fe21b9dc3b31ab"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/python/2027.1.1.claims.json",
+          "pages": 229,
+          "path": "packs/python/2027.1.1.json",
+          "sha256": "fc7c65af2a9ae7715586564024a5d183c44e2fada1cf439eafa05a4b56337247"
         }
       }
     },
@@ -2081,7 +2135,7 @@
     },
     "stripe": {
       "description": "Stripe payments, billing, API, and SDK documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 296,
@@ -2262,12 +2316,18 @@
           "pages": 296,
           "path": "packs/stripe/2026.12.9.json",
           "sha256": "8c201531df402fbcfc519910aadcf55202b0f1441f3d864bc667ef47c1f82204"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/stripe/2027.1.1.claims.json",
+          "pages": 296,
+          "path": "packs/stripe/2027.1.1.json",
+          "sha256": "bb785d3114d3f7e8df19353c67fee18be31edb8d09b9233f02e3c2f896740ad3"
         }
       }
     },
     "stripe-pricing": {
       "description": "Stripe pricing page",
-      "latest": "2026.12.30",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 1,
@@ -2357,12 +2417,18 @@
           "pages": 1,
           "path": "packs/stripe-pricing/2026.12.9.json",
           "sha256": "62242b2aa9a15b545833919d41cc0ad6035d025915fac081c26bb9ca20963462"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/stripe-pricing/2027.1.1.claims.json",
+          "pages": 1,
+          "path": "packs/stripe-pricing/2027.1.1.json",
+          "sha256": "ceaa6b4e37a44380501de31ba4e712d55b9df7b0cef48d54c91892a0b97c5172"
         }
       }
     },
     "supabase": {
       "description": "Supabase documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 290,
@@ -2520,12 +2586,18 @@
           "pages": 290,
           "path": "packs/supabase/2026.12.9.json",
           "sha256": "f2b3f2d89601eef50cb3d052c23b1e5ea4dfc1152ff5ee98a35eb99afb4c7bd5"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/supabase/2027.1.1.claims.json",
+          "pages": 290,
+          "path": "packs/supabase/2027.1.1.json",
+          "sha256": "008cbab8aff1657a804f9d4baf2dbf626e4997b47a7a3ded1ef25b1879ab3089"
         }
       }
     },
     "tailwindcss": {
       "description": "Tailwind CSS documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 297,
@@ -2706,6 +2778,12 @@
           "pages": 297,
           "path": "packs/tailwindcss/2026.12.9.json",
           "sha256": "4cadf00f55c38ee3037cbb4e7d171399f00f0900d49c130f7d0a1fde06c6531e"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/tailwindcss/2027.1.1.claims.json",
+          "pages": 297,
+          "path": "packs/tailwindcss/2027.1.1.json",
+          "sha256": "afea022ef6acaf090ddbffde0abf88d5b1a3fd0288c525681fa92c0730b53f52"
         }
       }
     },
@@ -2766,7 +2844,7 @@
     },
     "vercel": {
       "description": "Vercel platform documentation",
-      "latest": "2026.12.31",
+      "latest": "2027.1.1",
       "versions": {
         "2026.11.30": {
           "pages": 285,
@@ -2947,6 +3025,12 @@
           "pages": 285,
           "path": "packs/vercel/2026.12.9.json",
           "sha256": "34b03c65a928afeebd4cab7f82cc421158b25c76c5b62c070b21424dde2160f4"
+        },
+        "2027.1.1": {
+          "claims_path": "packs/vercel/2027.1.1.claims.json",
+          "pages": 277,
+          "path": "packs/vercel/2027.1.1.json",
+          "sha256": "0ee5a8c7e4e9c4fb37b7f14a04af5dec408cc0ae5f99f30b8482e78f91041f3d"
         }
       }
     },
